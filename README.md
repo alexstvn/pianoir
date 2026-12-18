@@ -26,8 +26,7 @@ python3 -m pianoir search --query "water imagery"
 python3 -m pytest -q tests
 ```
 
-Everything is plain files (CSV / JSON / JSONL) in `data/`, so there is no database and no login. Commit them
-to GitHub and the site in `docs/` serves them.
+Everything is plain files (CSV / JSON / JSONL) in `data/`.
 
 ## Repository layout
 
@@ -96,7 +95,7 @@ grade the new (query, work) pairs a stage brings up (`new_in_this_pool=yes`).
 python3 -m pianoir judge-ui      # opens http://127.0.0.1:8765 -- Ctrl+C to stop
 ```
 
-A local web app, separate from the public site because it writes files. Everything saves as you go.
+A local web app, separate from the public site because it writes files. Everything saves as you select save. This is primarily to make things easier to preview all at once while making judgements. Also allows us to see how many documents are left to grade.
 
 * **Relevance**: pick a stage and a query, then grade each pooled work 1–3 next to the query's
   narrative, the rendered score pages, the IMSLP metadata and the Wikipedia extract. Add a justification
