@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PianoIR · Explore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/PianoIcon.png">
+</head>
+<body>
+<main class="wrap">
+  <div class="hero" style="padding-bottom:8px">
+    <h1>Explore the collection</h1>
+    <p class="lede">BM25F runs right in your browser (a port of <code>pianoir/bm25.py</code>) over the same document
+      fields the Python pipeline indexes. Turn evidence sources on and off, or change their weights, to see what each one adds.</p>
+  </div>
+  <form class="searchbar" id="f">
+    <input type="search" id="q" placeholder='e.g. "water imagery", "lullaby", "virtuosic etude"' aria-label="Query">
+    <button class="primary" type="submit">Search</button>
+  </form>
+  <div class="fieldset" id="fields"></div>
+  <div class="fieldset">
+    <label>Preset run <select id="preset"></select></label>
+    <label>Era <select id="era"><option value="">any</option></select></label>
+    <label>k1 <input type="number" id="k1" step="0.1" value="1.2"></label>
+    <label>b <input type="number" id="b" step="0.05" value="0.75"></label>
+  </div>
+  <p class="small muted" id="info"></p>
+  <div class="cards" id="cards"></div>
+</main>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/bm25.js"></script>
+<script src="assets/js/explore.js"></script>
+</body>
+</html>

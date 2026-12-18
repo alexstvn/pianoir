@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PianoIR · Judging</title>
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/static/judge.css">
+<link rel="icon" href="assets/PianoIcon.png">
+</head>
+<body>
+<header class="site">
+  <div class="wrap wide">
+    <span class="brand">Piano<span>IR</span> · Judging</span>
+    <nav class="main" id="tabs">
+      <a href="#relevance" data-tab="relevance">Relevance</a>
+      <a href="#descriptions" data-tab="descriptions">Descriptions</a>
+      <a href="#rankings" data-tab="rankings">Rankings</a>
+      <a href="#pages" data-tab="pages">Pages</a>
+    </nav>
+    <span class="muted small" id="savestate"></span>
+    <button class="theme-toggle" type="button" id="theme">◐ theme</button>
+  </div>
+</header>
+
+<main class="wrap wide">
+  <p class="notice" id="loading">Loading…</p>
+
+  <!-- ============================================================ RELEVANCE -->
+  <section id="tab-relevance" class="tab" hidden>
+    <div class="toolbar">
+      <label>Pool up to stage <select id="r-stage"></select></label>
+      <label>Query <select id="r-query"></select></label>
+      <label><input type="checkbox" id="r-hide-runs" checked> Hide which runs found it (shuffled order)</label>
+      <label><input type="checkbox" id="r-show-mm"> Show model descriptions</label>
+      <label><input type="checkbox" id="r-unjudged"> Only unjudged</label>
+    </div>
+    <div class="narrative-box" id="r-narrative"></div>
+    <div class="split">
+      <aside class="list" id="r-list"></aside>
+      <article class="detail" id="r-detail"></article>
+    </div>
+    <p class="muted small keys">Keys: <kbd>1</kbd>–<kbd>5</kbd> grade · <kbd>Enter</kbd> save &amp; next ·
+      <kbd>J</kbd>/<kbd>K</kbd> next/previous work · <kbd>←</kbd>/<kbd>→</kbd> score page.
+      Grades save to <code>data/qrels/qrels.json</code>.</p>
+  </section>
+
+  <!-- ========================================================= DESCRIPTIONS -->
+  <section id="tab-descriptions" class="tab" hidden>
+    <div class="toolbar">
+      <label>Compare <select id="d-a"></select> vs <select id="d-b"></select></label>
+      <label><input type="checkbox" id="d-hide" checked> Hide which is which until saved</label>
+      <label><input type="checkbox" id="d-unreviewed"> Only unreviewed</label>
+      <span class="muted small" id="d-progress"></span>
+    </div>
+    <div class="split">
+      <aside class="list" id="d-list"></aside>
+      <article class="detail" id="d-detail"></article>
+    </div>
+    <details class="block small">
+      <summary>Rubric</summary>
+      <p><b>Accuracy</b> (1–5): does the description match what is printed on these pages: tempo marking,
+        meter, key, texture?<br><b>Specificity</b> (1–5): is it about <i>this</i> piece, or would it fit any
+        piece of the period?<br><b>Hallucination</b>: does it state something that is not on the page or is
+        wrong (invented tempo marking, wrong key or meter, movements that aren't there)?</p>
+    </details>
+    <div id="d-summary"></div>
+  </section>
+
+  <!-- ================================================================ PAGES -->
+  <section id="tab-pages" class="tab" hidden>
+    <p class="muted small">For each piece of a set, click the page where it <b>starts</b>, then the page where it
+      <b>ends</b> (click the same page twice for a one-page piece), then Save. Saves <code>pdf_pages</code> to
+      <code>data/seed/works_seed.csv</code>. Page numbers are PDF pages (1 = first page of the file).</p>
+    <div class="split">
+      <aside class="list" id="p-list"></aside>
+      <article class="detail" id="p-detail"></article>
+    </div>
+  </section>
+
+  <!-- ============================================================= RANKINGS -->
+  <section id="tab-rankings" class="tab" hidden>
+    <div class="toolbar">
+      <label>Query <select id="k-query"></select></label>
+      <span class="muted small">Cells are coloured by your grade; dashed = not judged yet. Click a cell to judge it.</span>
+    </div>
+    <div class="narrative-box" id="k-narrative"></div>
+    <div class="tablewrap" id="k-table"></div>
+    <h3>All queries</h3>
+    <p class="muted small">Mean over queries with at least one judgment, computed live from your grades (relevant =
+      grade ≥ <span id="k-thr"></span>). Official numbers come from <code>python3 -m pianoir evaluate</code>.</p>
+    <div class="tablewrap" id="k-summary"></div>
+  </section>
+</main>
+<script src="/static/judge.js"></script>
+</body>
+</html>

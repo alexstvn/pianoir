@@ -1,0 +1,99 @@
+{
+  "generated": "2026-12-18T14:12",
+  "n_works": 100,
+  "n_queries": 10,
+  "n_judged": 209,
+  "n_with_wiki": 88,
+  "mm_models": [
+    "mm_ollama",
+    "mm_ollama_blind"
+  ],
+  "stages": [
+    "metadata",
+    "wikipedia",
+    "multimodal",
+    "combined"
+  ],
+  "run_configs": {
+    "bm25_meta": {
+      "stage": "metadata",
+      "label": "BM25 - IMSLP metadata (raw)",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_raw": 1.0
+      },
+      "ready": true
+    },
+    "bm25_meta_norm": {
+      "stage": "metadata",
+      "label": "BM25 - normalized metadata + glosses",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_norm": 1.0
+      },
+      "ready": true
+    },
+    "bm25_wiki_only": {
+      "stage": "wikipedia",
+      "label": "BM25 - Wikipedia text only",
+      "fields": {
+        "wiki": 1.0
+      },
+      "ready": true
+    },
+    "bm25_meta_wiki": {
+      "stage": "wikipedia",
+      "label": "BM25 - metadata + Wikipedia",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_norm": 1.0,
+        "wiki": 1.0,
+        "wiki_composer": 0.3
+      },
+      "ready": true
+    },
+    "bm25_mm_ollama": {
+      "stage": "multimodal",
+      "label": "BM25 - metadata + local VLM score description",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_norm": 1.0,
+        "mm_ollama": 1.0
+      },
+      "ready": true
+    },
+    "bm25_mm_ollama_blind": {
+      "stage": "multimodal",
+      "label": "BM25 - metadata + local VLM description (blind: no title given)",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_norm": 1.0,
+        "mm_ollama_blind": 1.0
+      },
+      "ready": true
+    },
+    "bm25_all": {
+      "stage": "combined",
+      "label": "BM25 - all evidence",
+      "fields": {
+        "title": 3.0,
+        "composer": 2.0,
+        "meta_norm": 1.0,
+        "mm_ollama": 1.0,
+        "wiki": 1.0,
+        "wiki_composer": 0.3
+      },
+      "ready": true
+    }
+  },
+  "relevant_threshold": 2,
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  }
+}

@@ -1,0 +1,127 @@
+id,role,part_of,composer,query,imslp_page,era_bucket,title,key,part_match,pdf_pages,notes
+#bach-goldberg,work,,Johann Sebastian Bach,Goldberg Variations BWV 988 Bach,"Goldberg-Variationen, BWV 988 (Bach, Johann Sebastian)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+bach-wtc1,parent,,Johann Sebastian Bach,Das wohltemperierte Klavier I BWV 846-869 Bach,"Das wohltemperierte Klavier I, BWV 846-869 (Bach, Johann Sebastian)",Baroque,,,,,set: its annotated pieces are excerpt documents
+bach-french-suite-5,work,,Johann Sebastian Bach,French Suite No.5 BWV 816 Bach,"French Suite No.5 in G major, BWV 816 (Bach, Johann Sebastian)",Baroque,,,,1-8,dance suite
+#bach-italian-concerto,work,,Johann Sebastian Bach,Italian Concerto BWV 971 Bach,"Italienisches Konzert, BWV 971 (Bach, Johann Sebastian)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+#bach-inventions,work,,Johann Sebastian Bach,Inventions and Sinfonias BWV 772-801 Bach,"Inventions and Sinfonias, BWV 772-801 (Bach, Johann Sebastian)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+bach-partita-2,work,,Johann Sebastian Bach,Partita No.2 BWV 826 Bach,"Partita in C minor, BWV 826 (Bach, Johann Sebastian)",Baroque,,,,1-14,dance suite
+#handel-suite-hwv430,work,,George Frideric Handel,Suite in E major HWV 430 Handel,"Suite in E major, HWV 430 (Handel, George Frideric)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+scarlatti-k141,work,,Domenico Scarlatti,Keyboard Sonata in D minor K.141 Scarlatti,"Keyboard Sonata in D minor, K.141 (Scarlatti, Domenico)",Baroque,,,,1-6,
+#scarlatti-k380,work,,Domenico Scarlatti,Keyboard Sonata in E major K.380 Scarlatti,"Keyboard Sonata in E major, K.380 (Scarlatti, Domenico)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+#rameau-pieces-1724,work,,Jean-Philippe Rameau,Pièces de clavessin 1724 Rameau,"Pièces de clavecin avec une méthode, RCT 2-4 (Rameau, Jean-Philippe)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+#couperin-ordre-6,work,,François Couperin,Pièces de clavecin Livre 2 Couperin,"Pièces de clavecin, Livre 2 (Couperin, François)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+#purcell-suites,work,,Henry Purcell,A Choice Collection of Lessons Purcell,"A Choice Collection of Lessons for the Harpsichord or Spinnet (Purcell, Henry)",Baroque,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+mozart-k331,work,,Wolfgang Amadeus Mozart,Piano Sonata No.11 K.331 Mozart,"Piano Sonata No.11 in A major, K.331/300i (Mozart, Wolfgang Amadeus)",Classical,,,,1-12,
+mozart-k545,work,,Wolfgang Amadeus Mozart,Piano Sonata No.16 K.545 Mozart,"Piano Sonata No.16 in C major, K.545 (Mozart, Wolfgang Amadeus)",Classical,,,,1-8,
+mozart-k397,work,,Wolfgang Amadeus Mozart,Fantasia in D minor K.397 Mozart,"Fantasia in D minor, K.397/385g (Mozart, Wolfgang Amadeus)",Classical,,,,1-4,
+#mozart-k511,work,,Wolfgang Amadeus Mozart,Rondo in A minor K.511 Mozart,"Rondo in A minor, K.511 (Mozart, Wolfgang Amadeus)",Classical,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+haydn-hob16-52,work,,Joseph Haydn,Keyboard Sonata in E-flat major Hob.XVI:52 Haydn,"Keyboard Sonata in E-flat major, Hob.XVI:52 (Haydn, Joseph)",Classical,,,,1-17,
+#haydn-variations-f-minor,work,,Joseph Haydn,Variations in F minor Hob.XVII:6 Haydn,"Variations in F minor, Hob.XVII:6 (Haydn, Joseph)",Classical,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+beethoven-op13,work,,Ludwig van Beethoven,Piano Sonata No.8 Op.13 Beethoven,"Piano Sonata No.8, Op.13 (Beethoven, Ludwig van)",Classical,,,,1-16,Pathétique
+beethoven-op27-2,work,,Ludwig van Beethoven,Piano Sonata No.14 Op.27 No.2 Beethoven,"Piano Sonata No.14, Op.27 No.2 (Beethoven, Ludwig van)",Classical,,,,1-14,Moonlight
+beethoven-op53,work,,Ludwig van Beethoven,Piano Sonata No.21 Op.53 Beethoven,"Piano Sonata No.21, Op.53 (Beethoven, Ludwig van)",Classical,,,,3-30,Waldstein
+beethoven-fur-elise,work,,Ludwig van Beethoven,Für Elise WoO 59 Beethoven,"Für Elise, WoO 59 (Beethoven, Ludwig van)",Classical,,,,1-6,
+beethoven-bagatelles-op126,work,,Ludwig van Beethoven,6 Bagatelles Op.126 Beethoven,"6 Bagatelles, Op.126 (Beethoven, Ludwig van)",Classical,,,,1-14,
+#clementi-op36,work,,Muzio Clementi,6 Sonatinas Op.36 Clementi,"6 Piano Sonatinas, Op.36 (Clementi, Muzio)",Classical,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+schubert-d899,work,,Franz Schubert,4 Impromptus D.899 Schubert,"4 Impromptus, D.899 (Schubert, Franz)",Romantic,,,,1-30,
+schubert-d780,work,,Franz Schubert,Moments musicaux D.780 Schubert,"Moments musicaux, D.780 (Schubert, Franz)",Romantic,,,,1-16,
+schubert-wanderer,work,,Franz Schubert,Fantasie in C major D.760 Schubert,"Fantasie in C major, D.760 (Schubert, Franz)",Romantic,,,,1-26,Wanderer
+#field-nocturnes,work,,John Field,Nocturnes Field,"18 Nocturnes (Field, John)",Romantic,,,,,disabled to keep the collection at 100 documents (not in the submitted annotations)
+mendelssohn-op19b,work,,Felix Mendelssohn,Lieder ohne Worte Op.19b Mendelssohn,"Lieder ohne Worte, Op.19b (Mendelssohn, Felix)",Romantic,,,,1-11,incl. Venetian Gondola Song
+hensel-das-jahr,work,,Fanny Hensel,Das Jahr H.385 Hensel,"Das Jahr, H.385 (Hensel, Fanny)",Romantic,,,,1-98,months/seasons
+chopin-ballade-1,work,,Frédéric Chopin,Ballade No.1 Op.23 Chopin,"Ballade No.1, Op.23 (Chopin, Frédéric)",Romantic,,,,11-24,
+chopin-nocturnes-op9,parent,,Frédéric Chopin,3 Nocturnes Op.9 Chopin,"Nocturnes, Op.9 (Chopin, Frédéric)",Romantic,,,,,set: its annotated pieces are excerpt documents
+chopin-etudes-op10,parent,,Frédéric Chopin,12 Etudes Op.10 Chopin,"Études, Op.10 (Chopin, Frédéric)",Romantic,,,,,set: its annotated pieces are excerpt documents
+chopin-barcarolle,work,,Frédéric Chopin,Barcarolle Op.60 Chopin,"Barcarolle, Op.60 (Chopin, Frédéric)",Romantic,,,,1-7,water/boat
+chopin-mazurkas-op17,parent,,Frédéric Chopin,4 Mazurkas Op.17 Chopin,"Mazurkas, Op.17 (Chopin, Frédéric)",Romantic,,,,,set: its annotated pieces are excerpt documents
+chopin-polonaise-op53,work,,Frédéric Chopin,Polonaise Op.53 Chopin,"Polonaise in A-flat major, Op.53 (Chopin, Frédéric)",Romantic,,,,1-14,Heroic
+chopin-berceuse,work,,Frédéric Chopin,Berceuse Op.57 Chopin,"Berceuse, Op.57 (Chopin, Frédéric)",Romantic,,,,1-4,lullaby
+schumann-kinderszenen,work,,Robert Schumann,Kinderszenen Op.15 Schumann,"Kinderszenen, Op.15 (Schumann, Robert)",Romantic,,,,2-17,childhood
+schumann-carnaval,work,,Robert Schumann,Carnaval Op.9 Schumann,"Carnaval, Op.9 (Schumann, Robert)",Romantic,,,,1-28,
+schumann-kreisleriana,work,,Robert Schumann,Kreisleriana Op.16 Schumann,"Kreisleriana, Op.16 (Schumann, Robert)",Romantic,,,,1-32,
+clara-schumann-op6,work,,Clara Schumann,Soirées musicales Op.6 Schumann Clara,"Soirées musicales, Op.6 (Schumann, Clara)",Romantic,,,,2-21,
+liszt-annees-1,work,,Franz Liszt,Années de pèlerinage I S.160 Liszt,"Années de pèlerinage I, S.160 (Liszt, Franz)",Romantic,,,,1-62,nature/Switzerland
+liszt-annees-3,parent,,Franz Liszt,Années de pèlerinage III S.163 Liszt,"Années de pèlerinage III, S.163 (Liszt, Franz)",Romantic,,,,,set: its annotated pieces are excerpt documents
+liszt-hungarian-rhapsody-2,work,,Franz Liszt,Hungarian Rhapsody No.2 S.244/2 Liszt,"Hungarian Rhapsody No.2, S.244/2 (Liszt, Franz)",Romantic,,,,2-18,folk-inspired virtuosic
+liszt-sonata,work,,Franz Liszt,Piano Sonata in B minor S.178 Liszt,"Piano Sonata in B minor, S.178 (Liszt, Franz)",Romantic,,,,4-37,
+liszt-liebestraume,work,,Franz Liszt,Liebesträume S.541 Liszt,"Liebesträume, S.541 (Liszt, Franz)",Romantic,,,,3-21,
+alkan-op39,work,,Charles-Valentin Alkan,12 Etudes in All the Minor Keys Op.39 Alkan,"12 Etudes in All the Minor Keys, Op.39 (Alkan, Charles-Valentin)",Romantic,,,,1-25,virtuosic
+brahms-op117,work,,Johannes Brahms,3 Intermezzi Op.117 Brahms,"3 Intermezzi, Op.117 (Brahms, Johannes)",Romantic,,,,5-17,lullaby / late
+brahms-op118,parent,,Johannes Brahms,6 Klavierstücke Op.118 Brahms,"6 Klavierstücke, Op.118 (Brahms, Johannes)",Romantic,,,,,set: its annotated pieces are excerpt documents
+grieg-op43,work,,Edvard Grieg,Lyric Pieces Book 3 Op.43 Grieg,"Lyric Pieces, Op.43 (Grieg, Edvard)",Romantic,,,,1-16,To Spring
+grieg-ballade-op24,work,,Edvard Grieg,Ballade Op.24 Grieg,"Ballade, Op.24 (Grieg, Edvard)",Romantic,,,,1-18,variations on Norwegian folk song
+grieg-slatter-op72,work,,Edvard Grieg,Slåtter Op.72 Grieg,"Norwegian Peasant Dances, Op.72 (Grieg, Edvard)",Romantic,,,,1-47,Norwegian peasant dances
+mussorgsky-pictures,work,,Modest Mussorgsky,Pictures at an Exhibition Mussorgsky,"Pictures at an Exhibition (Mussorgsky, Modest)",Romantic,,,,3-34,
+tchaikovsky-seasons,work,,Pyotr Tchaikovsky,The Seasons Op.37a Tchaikovsky,"The Seasons, Op.37a (Tchaikovsky, Pyotr)",Romantic,,,,4-61,
+balakirev-islamey,work,,Mily Balakirev,Islamey Balakirev,"Islamey, Op.18 (Balakirev, Mily)",Romantic,,,,1-18,folk-inspired virtuosic
+dvorak-humoresques,work,,Antonín Dvořák,8 Humoresques Op.101 Dvořák,"8 Humoresques, Op.101 (Dvořák, Antonín)",Romantic,,,,1-3,
+smetana-czech-dances,work,,Bedřich Smetana,Czech Dances Smetana,"České tance I, JB 1:107 (Smetana, Bedřich)",Romantic,,,,1-20,folk dance
+gottschalk-banjo,work,,Louis Moreau Gottschalk,The Banjo Op.15 Gottschalk,"Le banjo, Op.15 (Gottschalk, Louis Moreau)",Romantic,,,,2-14,American
+chaminade-op35,work,,Cécile Chaminade,6 Études de concert Op.35 Chaminade,"6 Études de concert, Op.35 (Chaminade, Cécile)",Romantic,,,,1-55,Automne
+franck-prelude-choral-fugue,work,,César Franck,Prélude Choral et Fugue Franck,"Prélude, choral et fugue (Franck, César)",Romantic,,,,1-22,
+faure-barcarolle-1,work,,Gabriel Fauré,Barcarolle No.1 Op.26 Fauré,"Barcarolle No.1, Op.26 (Fauré, Gabriel)",Late Romantic/Impressionist,,,,1-7,water/boat
+debussy-images-1,parent,,Claude Debussy,Images Set 1 L.110 Debussy,"Images, 1re série, CD 105 (Debussy, Claude)",Late Romantic/Impressionist,,,,,set: its annotated pieces are excerpt documents
+debussy-estampes,work,,Claude Debussy,Estampes L.100 Debussy,"Estampes, CD 108 (Debussy, Claude)",Late Romantic/Impressionist,,,,3-26,Pagodes / rain
+debussy-preludes-1,parent,,Claude Debussy,Préludes Book 1 L.117 Debussy,"Préludes, Livre 1, CD 125 (Debussy, Claude)",Late Romantic/Impressionist,,,,,set: its annotated pieces are excerpt documents
+debussy-suite-bergamasque,work,,Claude Debussy,Suite bergamasque L.75 Debussy,"Suite bergamasque, CD 82 (Debussy, Claude)",Late Romantic/Impressionist,,,,1-6,Clair de lune
+debussy-childrens-corner,work,,Claude Debussy,Children's Corner L.113 Debussy,"Children's Corner, CD 119 (Debussy, Claude)",Late Romantic/Impressionist,,,,1-28,childhood
+debussy-isle-joyeuse,work,,Claude Debussy,L'isle joyeuse L.106 Debussy,"L'isle joyeuse, CD 109 (Debussy, Claude)",Late Romantic/Impressionist,,,,1-13,
+ravel-jeux-deau,work,,Maurice Ravel,Jeux d'eau M.30 Ravel,"Jeux d'eau, M.30 (Ravel, Maurice)",Late Romantic/Impressionist,,,,1-13,water imagery
+ravel-miroirs,work,,Maurice Ravel,Miroirs M.43 Ravel,"Miroirs, M.43 (Ravel, Maurice)",Late Romantic/Impressionist,,,,1-48,Une barque sur l'océan
+ravel-gaspard,work,,Maurice Ravel,Gaspard de la nuit M.55 Ravel,"Gaspard de la nuit, M.55 (Ravel, Maurice)",Late Romantic/Impressionist,,,,1-36,Ondine
+ravel-sonatine,work,,Maurice Ravel,Sonatine M.40 Ravel,"Sonatine, M.40 (Ravel, Maurice)",Late Romantic/Impressionist,,,,1-14,
+ravel-pavane,work,,Maurice Ravel,Pavane pour une infante défunte M.19 Ravel,"Pavane pour une infante défunte, M.19 (Ravel, Maurice)",Late Romantic/Impressionist,,,,3-8,
+ravel-tombeau,work,,Maurice Ravel,Le tombeau de Couperin M.68 Ravel,"Le tombeau de Couperin, M.68 (Ravel, Maurice)",20th Century,,,,4-34,neo-Baroque dances
+satie-gymnopedies,parent,,Erik Satie,3 Gymnopédies Satie,"3 Gymnopédies (Satie, Erik)",Late Romantic/Impressionist,,,,,set: its annotated pieces are excerpt documents
+satie-gnossiennes,work,,Erik Satie,Gnossiennes Satie,"Gnossiennes (Satie, Erik)",Late Romantic/Impressionist,,,,1-14,
+scriabin-op8,work,,Alexander Scriabin,12 Etudes Op.8 Scriabin,"12 Etudes, Op.8 (Scriabin, Aleksandr)",Late Romantic/Impressionist,,,,1-41,
+scriabin-sonata-5,work,,Alexander Scriabin,Piano Sonata No.5 Op.53 Scriabin,"Piano Sonata No.5, Op.53 (Scriabin, Aleksandr)",20th Century,,,,1-25,
+rachmaninoff-op3,work,,Sergei Rachmaninoff,Morceaux de fantaisie Op.3 Rachmaninoff,"Morceaux de fantaisie, Op.3 (Rachmaninoff, Sergei)",Late Romantic/Impressionist,,,,4-30,Prelude in C-sharp minor / bells
+rachmaninoff-op23,work,,Sergei Rachmaninoff,10 Preludes Op.23 Rachmaninoff,"10 Preludes, Op.23 (Rachmaninoff, Sergei)",20th Century,,,,2-49,
+albeniz-iberia,parent,,Isaac Albéniz,Iberia Albéniz,"Iberia (Albéniz, Isaac)",Late Romantic/Impressionist,,,,,set: its annotated pieces are excerpt documents
+albeniz-suite-espanola,work,,Isaac Albéniz,Suite española Op.47 Albéniz,"Suite española No.1, Op.47 (Albéniz, Isaac)",Late Romantic/Impressionist,,,,1-60,Spain
+granados-goyescas,work,,Enrique Granados,Goyescas Op.11 Granados,"Goyescas (piano suite) (Granados, Enrique)",20th Century,,,,1-68,Spain
+janacek-overgrown-path,work,,Leoš Janáček,On an Overgrown Path Janáček,"Po zarostlém chodníčku (Janáček, Leoš)",20th Century,,,,1-44,
+bartok-allegro-barbaro,work,,Béla Bartók,Allegro barbaro Sz.49 Bartók,"Allegro barbaro, Sz.49 (Bartók, Béla)",20th Century,,,,1-6,folk-inspired percussive
+bartok-romanian-dances,work,,Béla Bartók,Romanian Folk Dances Sz.56 Bartók,"Romanian Folk Dances, Sz.56 (Bartók, Béla)",20th Century,,,,1-8,folk dance
+bartok-for-children,work,,Béla Bartók,For Children Sz.42 Bartók,"For Children, Sz.42 (Bartók, Béla)",20th Century,,,,1-80,folk songs / pedagogical
+joplin-maple-leaf,work,,Scott Joplin,Maple Leaf Rag Joplin,"Maple Leaf Rag (Joplin, Scott)",20th Century,,,,2-4,ragtime
+joplin-entertainer,work,,Scott Joplin,The Entertainer Joplin,"The Entertainer (Joplin, Scott)",20th Century,,,,2-5,ragtime
+boulanger-trois-morceaux,work,,Lili Boulanger,3 Morceaux pour piano Boulanger,"3 Morceaux (Boulanger, Lili)",20th Century,,,,1-13,D'un vieux jardin
+beach-op15,work,,Amy Beach,Sketches Op.15 Beach,"4 Sketches, Op.15 (Beach, Amy Marcy)",Late Romantic/Impressionist,,,,1-18,
+beethoven-op2-1,work,,Ludwig van Beethoven,,"Piano Sonata No.1, Op.2 No.1 (Beethoven, Ludwig van)",Classical,,,,1-14,
+beethoven-op31-2,work,,Ludwig van Beethoven,,"Piano Sonata No.17, Op.31 No.2 (Beethoven, Ludwig van)",Classical,,,,1-20,
+beethoven-op111,work,,Ludwig van Beethoven,,"Piano Sonata No.32, Op.111 (Beethoven, Ludwig van)",Romantic,,,,1-20,
+schubert-d783,work,,Franz Schubert,,"18 German Dances and Ecossaises, D.783 (Schubert, Franz)",Romantic,,,,1-6,
+czerny-op299,work,,Carl Czerny,,"Die Schule der Geläufigkeit, Op.299 (Czerny, Carl)",Romantic,,,,2-101,
+chopin-nocturne-c-sharp-minor,work,,Frédéric Chopin,,"Nocturne in C-sharp minor, B.49 (Chopin, Frédéric)",Romantic,,,,1-3,
+chopin-sonata-2,work,,Frédéric Chopin,,"Piano Sonata No.2, Op.35 (Chopin, Frédéric)",Romantic,,,,1-16,
+liszt-lugubre-gondola,work,,Franz Liszt,,"La lugubre gondola, S.200 (Liszt, Franz)",Romantic,,,,1-4,
+grieg-op65,work,,Edvard Grieg,,"Lyric Pieces, Op.65 (Grieg, Edvard)",Romantic,,,,1-31,
+ravel-valses-nobles,work,,Maurice Ravel,,"Valses nobles et sentimentales, M.61 (Ravel, Maurice)",Late Romantic/Impressionist,,,,1-25,
+debussy-plus-que-lente,work,,Claude Debussy,,"La plus que lente, CD 128 (Debussy, Claude)",Late Romantic/Impressionist,,,,2-7,
+chopin-preludes-op28,parent,,Frédéric Chopin,,"Preludes, Op.28 (Chopin, Frédéric)",Romantic,,,,,
+chopin-etudes-op25,parent,,Frédéric Chopin,,"Études, Op.25 (Chopin, Frédéric)",Romantic,,,,,
+liszt-transcendental,parent,,Franz Liszt,,"Études d'exécution transcendante, S.139 (Liszt, Franz)",Romantic,,,,,
+chopin-waltzes-op64,parent,,Frédéric Chopin,,"Waltzes, Op.64 (Chopin, Frédéric)",Romantic,,,,,
+debussy-reflets-dans-leau,excerpt,debussy-images-1,,,,,"Reflets dans l'eau (Images, 1re série, No.1)",,Reflets,1-7,annotated piece
+liszt-jeux-deaux-villa-deste,excerpt,liszt-annees-3,,,,,"Les jeux d'eaux à la Villa d'Este (Années de pèlerinage III, No.4)",,jeux d'eaux,22-35,annotated piece
+albeniz-triana,excerpt,albeniz-iberia,,,,,"Triana (Iberia, Book II, No.6)",,Triana,61-72,annotated piece
+chopin-mazurka-op17-4,excerpt,chopin-mazurkas-op17,,,,,"Mazurka in A minor, Op.17 No.4",A minor,#4,7-9,annotated piece
+bach-wtc1-prelude-c,excerpt,bach-wtc1,,,,,"Prelude in C major, BWV 846 (The Well-Tempered Clavier, Book I)",C major,Prelude and Fugue in C major BWV 846\b,3-5,annotated piece
+chopin-etude-op10-1,excerpt,chopin-etudes-op10,,,,,"Étude in C major, Op.10 No.1",C major,^1\.,1-4,annotated piece
+chopin-etude-op10-4,excerpt,chopin-etudes-op10,,,,,"Étude in C-sharp minor, Op.10 No.4 ('Torrent')",C-sharp minor,^4\.,10-14,annotated piece
+chopin-etude-op10-12,excerpt,chopin-etudes-op10,,,,,"Étude in C minor, Op.10 No.12 ('Revolutionary')",C minor,^12\.,36-39,annotated piece
+chopin-etude-op25-11,excerpt,chopin-etudes-op25,,,,,"Étude in A minor, Op.25 No.11 ('Winter Wind')",A minor,^11\.,33-39,annotated piece
+liszt-feux-follets,excerpt,liszt-transcendental,,,,,Feux follets (Transcendental Étude No.5),B-flat major,Feux follets,29-39,annotated piece
+chopin-prelude-op28-4,excerpt,chopin-preludes-op28,,,,,"Prelude in E minor, Op.28 No.4",E minor,^4\.,4,annotated piece
+chopin-prelude-op28-15,excerpt,chopin-preludes-op28,,,,,"Prelude in D-flat major, Op.28 No.15 ('Raindrop')",D-flat major,^15\.,17-19,annotated piece
+chopin-prelude-op28-16,excerpt,chopin-preludes-op28,,,,,"Prelude in B-flat minor, Op.28 No.16",B-flat minor,^16\.,20-22,annotated piece
+chopin-prelude-op28-20,excerpt,chopin-preludes-op28,,,,,"Prelude in C minor, Op.28 No.20",C minor,^20\.,30,annotated piece
+chopin-nocturne-op9-2,excerpt,chopin-nocturnes-op9,,,,,"Nocturne in E-flat major, Op.9 No.2",E-flat major,^2\.,2-4,annotated piece
+chopin-waltz-op64-2,excerpt,chopin-waltzes-op64,,,,,"Waltz in C-sharp minor, Op.64 No.2",C-sharp minor,^2\.,6-9,annotated piece
+chopin-funeral-march,excerpt,chopin-sonata-2,,,,,"Marche funèbre (Piano Sonata No.2, Op.35, 3rd movement)",B-flat minor,Marche fun,11-13,annotated piece
+schumann-traumerei,excerpt,schumann-kinderszenen,,,,,"Träumerei (Kinderszenen, Op.15 No.7)",F major,Träumerei|Traumerei,9,annotated piece
+debussy-cathedrale-engloutie,excerpt,debussy-preludes-1,,,,,"La cathédrale engloutie (Préludes, Livre 1, No.10)",,cath[ée]drale,38-42,annotated piece
+satie-gymnopedie-1,excerpt,satie-gymnopedies,,,,,Gymnopédie No.1,,#1,2-5,annotated piece
+brahms-op118-2,excerpt,brahms-op118,,,,,"Intermezzo in A major, Op.118 No.2",A major,#2,3-6,annotated piece

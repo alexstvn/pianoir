@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+# raw HTTP cache stays local (large)
+data/cache/
+# Score PDFs ARE committed (data/pdfs/*.pdf, about 395 MB) so the collection can be checked without
+# downloading from IMSLP; see data/pdfs/README.md. These are PDFs of disabled seed rows (not in the
+# collection), so they stay local:
+data/pdfs/bach-goldberg.pdf
+data/pdfs/bach-inventions.pdf
+data/pdfs/bach-italian-concerto.pdf
+data/pdfs/clementi-op36.pdf
+data/pdfs/couperin-ordre-6.pdf
+data/pdfs/field-nocturnes.pdf
+data/pdfs/handel-suite-hwv430.pdf
+data/pdfs/haydn-variations-f-minor.pdf
+data/pdfs/mozart-k511.pdf
+data/pdfs/purcell-suites.pdf
+data/pdfs/rameau-pieces-1724.pdf
+data/pdfs/scarlatti-k380.pdf
+data/pages/

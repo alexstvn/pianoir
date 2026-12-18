@@ -1,0 +1,40 @@
+{
+  "beethoven-fur-elise": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": "The meter is actually 3/8 and is a standalone piece (not a movement)"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": "The meter is actually 3/8"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-14"
+  },
+  "beethoven-op27-2": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Correct period but genre could be more accurate (i.e. piano sonata)"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Period is actually classical, but it correctly identifies it as a piano sonata."
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "The pieces are in cut time and contain multiple movements with differing speeds (e.g. allegretto)",
+    "date": "2026-12-17"
+  }
+}

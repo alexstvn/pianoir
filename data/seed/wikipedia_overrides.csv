@@ -1,0 +1,38 @@
+id,wikipedia_title,notes
+couperin-ordre-6,NONE,heuristic matched "L'art de toucher le clavecin" (a treatise) - wrong work
+liszt-sonata,Piano Sonata in B minor (Liszt),heuristic missed
+schubert-d899,Impromptus (Schubert),heuristic missed; article covers D.899 and D.935
+schubert-d780,Six moments musicaux (Schubert),"Moments musicaux" is a disambiguation page
+debussy-preludes-1,Préludes (Debussy),heuristic missed; article covers both books
+debussy-reflets-dans-leau,Images (Debussy),piece of a set: article covering it
+liszt-jeux-deaux-villa-deste,Années de pèlerinage,piece of a set: no article of its own
+albeniz-triana,Iberia (Albéniz),piece of a set
+chopin-mazurka-op17-4,"Mazurkas, Op. 17 (Chopin)",piece of a set
+bach-wtc1-prelude-c,"Prelude and Fugue in C major, BWV 846",piece of a set
+chopin-etude-op10-1,"Étude Op. 10, No. 1 (Chopin)",piece's own article
+chopin-etude-op10-4,"Étude Op. 10, No. 4 (Chopin)",piece's own article
+chopin-etude-op10-12,"Étude Op. 10, No. 12 (Chopin)",piece's own article
+chopin-etude-op25-11,"Étude Op. 25, No. 11 (Chopin)",piece's own article
+liszt-feux-follets,Transcendental Étude No. 5 (Liszt),piece's own article
+chopin-prelude-op28-4,"Prelude, Op. 28, No. 4 (Chopin)",piece's own article
+chopin-prelude-op28-15,"Prelude, Op. 28, No. 15 (Chopin)",piece's own article
+chopin-prelude-op28-16,"Prelude, Op. 28, No. 16 (Chopin)",piece's own article
+chopin-prelude-op28-20,"Prelude, Op. 28, No. 20 (Chopin)",piece's own article
+chopin-nocturne-op9-2,"Nocturnes, Op. 9 (Chopin)",piece of a set
+chopin-waltz-op64-2,"Waltz in C-sharp minor, Op. 64, No. 2 (Chopin)",piece's own article
+chopin-funeral-march,Piano Sonata No. 2 (Chopin),movement of a sonata
+schumann-traumerei,Kinderszenen,Träumerei redirects to Kinderszenen
+debussy-cathedrale-engloutie,La cathédrale engloutie,piece's own article
+satie-gymnopedie-1,Gymnopédies,piece of a set
+brahms-op118-2,"Six Pieces for Piano, Op. 118 (Brahms)",piece of a set
+chopin-nocturne-c-sharp-minor,"Nocturne in C-sharp minor, Op. posth. (Chopin)",new work
+czerny-op299,NONE,no Wikipedia article for Op.299
+schubert-d783,NONE,no Wikipedia article for D.783
+beethoven-op2-1,Piano Sonata No. 1 (Beethoven),new work
+beethoven-op31-2,Piano Sonata No. 17 (Beethoven),new work
+beethoven-op111,Piano Sonata No. 32 (Beethoven),new work
+chopin-sonata-2,Piano Sonata No. 2 (Chopin),new work
+liszt-lugubre-gondola,La lugubre gondola,new work
+grieg-op65,Lyric Pieces,annotation quotes the Lyric Pieces article
+ravel-valses-nobles,Valses nobles et sentimentales (Ravel),new work
+debussy-plus-que-lente,La plus que lente,new work

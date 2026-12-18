@@ -1,0 +1,3 @@
+work_id,title,composer,mm_ollama_accuracy,mm_ollama_specificity,mm_ollama_hallucination,mm_ollama_notes,mm_ollama_blind_accuracy,mm_ollama_blind_specificity,mm_ollama_blind_hallucination,mm_ollama_blind_notes,preferred,notes,date
+beethoven-fur-elise,Für Elise,Ludwig van Beethoven,4,5,no,The meter is actually 3/8,3,5,no,The meter is actually 3/8 and is a standalone piece (not a movement),mm_ollama,,2026-12-14
+beethoven-op27-2,Piano Sonata No.14,Ludwig van Beethoven,3,4,no,Correct period but genre could be more accurate (i.e. piano sonata),3,4,no,"Period is actually classical, but it correctly identifies it as a piano sonata.",mm_ollama_blind,The pieces are in cut time and contain multiple movements with differing speeds (e.g. allegretto),2026-12-17

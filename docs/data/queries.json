@@ -1,0 +1,81 @@
+{
+  "_readme": "The 10 queries and narratives from the submitted sample (SampleQueriesAndAnnotations.pdf), copied verbatim. 'query' is the text the systems search for; 'narrative' says what counts as relevant. Grades are 1-3. The submitted annotations are in data/judgments/submitted_annotations.csv.",
+  "grade_scale": {
+    "3": "very relevant",
+    "2": "somewhat relevant",
+    "1": "not relevant"
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "Water imagery",
+      "category": "abstract",
+      "status": "submitted",
+      "narrative": "A pianist wants pieces that evoke water: fountains, rain, reflections, or waves. A piece is highly relevant if the music or its title/program deliberately portrays water, and somewhat relevant if the water connection is a nickname or a secondary association. Bonus points if the wikipedia description",
+      "note": "The last sentence is cut off in the submitted PDF; finish it here if you want."
+    },
+    {
+      "id": "Q02",
+      "query": "Folk-inspired, virtuosic pieces",
+      "category": "abstract",
+      "status": "submitted",
+      "narrative": "The user wants to find pieces that are folk-inspired (inspired by non-standard/high societal cultures, more dance-like) and virtuosic (fast or larger pieces, meant for showing off skill almost). A piece is considered highly relevant if the rhythm resembles that of a dance or particular melodies or themes that might emit folk instruments. Particular composers might include Bartok, Chopin, Liszt, or Haydn. Something of note is that folk pieces tend to fall in the Romantic era or early Contemporary era of classical music."
+    },
+    {
+      "id": "Q03",
+      "query": "Stormy, intense pieces",
+      "category": "abstract",
+      "status": "submitted",
+      "narrative": "The user wants to find pieces that are considered stormy: thundering, angry, tumultuous, or tragic. Intense pieces can sound rather dense or almost violent. A piece is relevant if a movement is associated with that type of character, which can stem from the score (minor key, dense arrangement, tempo or contains keywords like appassionato) or text descriptions/nicknames (e.g. Tempest, Winter Wind)."
+    },
+    {
+      "id": "Q04",
+      "query": "Etude-style pieces",
+      "category": "objective",
+      "status": "submitted",
+      "narrative": "A user wants pieces built around a specific technical challenge. A piece is very relevant if it is titled or is categorized as étude, study, or exercise. It is somewhat relevant if it isn’t titled that way but works like one, with a single figuration repeated throughout."
+    },
+    {
+      "id": "Q05",
+      "query": "Impressionist pieces",
+      "category": "objective/abstract",
+      "status": "submitted",
+      "narrative": "A pianist wants pieces in the French impressionist style, marked by whole-tone and modal scales, parallel chords, blurred tonality, and evocative titles, mostly from around 1890 to 1920. The period and composer are checkable, but the label itself is stylistic. A piece is very relevant if it clearly uses these techniques or its genre/style is defined as such. It is somewhat relevant if it is a precursor or an influenced work that doesn’t use them as consistently."
+    },
+    {
+      "id": "Q06",
+      "query": "Slow pieces in minor key",
+      "category": "objective",
+      "status": "submitted",
+      "narrative": "A pianist wants slow pieces in a minor key. A piece is very relevant if the key is minor and the tempo marking is slow (Largo, Lento, Adagio, Andante) for the piece as a whole. It is somewhat relevant if only one movement is slow and minor, or if the piece mixes keys or tempos. It is not relevant if it is fast or in a major key."
+    },
+    {
+      "id": "Q07",
+      "query": "Waltzes",
+      "category": "objective",
+      "status": "submitted",
+      "narrative": "A pianist wants waltzes. A piece is very relevant if it is titled or categorized as a waltz (valse) and is in triple meter. It is somewhat relevant if it is a closely related triple-meter dance or a direct precursor. It is not relevant if it is in triple meter but a different genre."
+    },
+    {
+      "id": "Q08",
+      "query": "Classical sonatas by Mozart or Beethoven",
+      "category": "objective",
+      "status": "submitted",
+      "narrative": "A pianist wants solo piano sonatas by Mozart or Beethoven from the Classical period. A piece is very relevant if the composer is Mozart or Beethoven and it is a solo piano sonata whose style/genre is categorized as ‘Classical”. It is somewhat relevant if the composer matches but the work is not a typical Classical sonata (a late Beethoven sonata, or a non-sonata form). It is not relevant if the composer is different or if it is not a Sonata."
+    },
+    {
+      "id": "Q09",
+      "query": "Funeral-sounding, short works",
+      "category": "abstract",
+      "status": "submitted",
+      "narrative": "A pianist wants short pieces with a funereal, mournful character: slow march-like tempo, repeated or tolling low notes, minor key, a solemn mood. A piece is very relevant if it is both short (a few minutes/pages at most) and clearly funereal in the description. It is somewhat relevant if it is funereal but long, or if the funereal section is part of a larger work."
+    },
+    {
+      "id": "Q10",
+      "query": "Character pieces",
+      "category": "abstract/objective",
+      "status": "submitted",
+      "narrative": "A pianist wants character pieces: these are short, single-movement works built around a particular mood, image, or idea, usually with a descriptive title, common in the Romantic period. A piece is very relevant if it is short (only a few pages at most) and has an evocative title or clear program. It is somewhat relevant if it is a short, mood-focused piece without a descriptive title, or a larger single-movement work with a narrative character. It is not relevant if it is a multi-movement work in abstract form."
+    }
+  ]
+}

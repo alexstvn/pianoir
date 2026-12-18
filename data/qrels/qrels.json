@@ -1,0 +1,1694 @@
+{
+  "Q01": {
+    "ravel-jeux-deau": {
+      "grade": 3,
+      "justification": "Title and music depict fountain/water play",
+      "description_check": "“variously translated as \"Fountains\", \"Playing Water\", or literally \"Water Games\"”, “shimmering, and cascading piano figurations, which are meant to evoke the sound of flowing water”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "debussy-reflets-dans-leau": {
+      "grade": 3,
+      "justification": "Title and pianistic texture evoke reflections on water",
+      "description_check": "“Reflections in the Water”, “Writing \"images\", Debussy was purposely intending not to create linear musical progression, but a sonic representation of water”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "liszt-jeux-deaux-villa-deste": {
+      "grade": 3,
+      "justification": "Explicit fountain imagery",
+      "description_check": "Title translates to: “The Water Games at the Villa d'Este”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-prelude-op28-15": {
+      "grade": 2,
+      "justification": "Nickname, not the composer’s title; depiction is disputed",
+      "description_check": "“because of the repeating A♭, with its suggestion of the \"gentle patter\" of rain”, “While playing his piano he had a dream: He saw himself drowned in a lake. Heavy drops of icy water fell in a regular rhythm on his breast, and when I made him listen to the sound of the drops of water indeed falling in rhythm on the roof”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op13": {
+      "grade": 1,
+      "justification": "No water association",
+      "description_check": "No mention of water or similar words in Wiki description.",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "mendelssohn-op19b": {
+      "grade": 1,
+      "justification": "This is not relevant because it does not contain anything that might depict water imagery.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "ravel-gaspard": {
+      "grade": 1,
+      "justification": "Although this is by Ravel, the imagery depicted is not necessarily meant to be associated with water.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "rachmaninoff-op3": {
+      "grade": 1,
+      "justification": "The imagery depicted is not necessarily meant to be associated with water.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "joplin-entertainer": {
+      "grade": 1,
+      "justification": "This is more of a jazz piece whose music or annotations remotely reflect water imagery.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-14"
+    },
+    "chopin-barcarolle": {
+      "grade": 1,
+      "justification": "the imagery depicted is not necessarily meant to be associated with water - instead it seems to be more associated with singing.",
+      "description_check": "\"imitate the style of the great arias and scenas from the bel canto operatic repertoire.\"",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "bartok-for-children": {
+      "grade": 3,
+      "justification": "This seems to be a series of character pieces that have a wide range of imagery - it seems as though there are a small number of pieces that to encompass water imagery.",
+      "description_check": "\"Allegro molto (A minor) :11. Me and the rain.\", \"Allegro grazioso (C major) :24. Water, water everywhere.\", \"Poco andante (G minor) :13. A swim in the river.\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "debussy-estampes": {
+      "grade": 3,
+      "justification": "A movement of this work explicitly has a movement labeled with rainstorms (jardins sous la pluie = gardens under the rain).",
+      "description_check": "\"Jardins sous la pluie describes a garden in the Normandy town of Orbec during an extremely violent rainstorm. Throughout the piece, various sections evoke wind blowing, a thunderstorm raging, and raindrops falling, employing chromatic, whole tone, major and minor scales for dramatic effect. It makes use of two folk melodies, the lullaby \"Dodo, l'enfant do [fr]\" and \"Nous n'irons plus au bois [fr] parce qu'il fait un temps insupportable\" (We will no longer go to the woods because the weather is unbearable).\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "scriabin-sonata-5": {
+      "grade": 1,
+      "justification": "This is just a piano sonata and has no imagery associated with it.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-14"
+    },
+    "faure-barcarolle-1": {
+      "grade": 2,
+      "justification": "The title \"barcarolle\" refers to a folk song type that is sung by gondaliers, which is meant to mimic movement on the river / swaying of boats.",
+      "description_check": "",
+      "evidence_used": "score, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "ravel-miroirs": {
+      "grade": 3,
+      "justification": "This contains a movement that is directly titled \"Une barque sur l'océan\" = A Boat on the Ocean.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "tchaikovsky-seasons": {
+      "grade": 1,
+      "justification": "Although this has strong nature imagery, it actually does not include anything with water.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "beethoven-op27-2": {
+      "grade": 2,
+      "justification": "Even though the composer did not intend for this work to have water imagery, there are people that have compared this piece to water imagery (boats, lakes, etc)",
+      "description_check": "\"The lake reposes in twilit moon-shimmer [Mondenschimmer], muffled waves strike the dark shore\", \"Rellstab compares this work to a boat, visiting, by moonlight, the remote parts of Lake Lucerne\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "debussy-cathedrale-engloutie": {
+      "grade": 3,
+      "justification": "This piece is meant to depict a cathedral submerged in water (the sunken cathedral translation)",
+      "description_check": "\"a cathedral, submerged underwater off the coast\", \"rises up from the sea on clear mornings when the water is transparent\", \"Submerged landscape\", \"shimmering effect\"",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "liszt-annees-1": {
+      "grade": 3,
+      "justification": "There are a few movements that are meant to depict water scenery like: Au lac de Wallenstadt (At Lake Wallenstadt), Au bord d'une source (Beside a Spring), and Orage (Storm).",
+      "description_check": "\"Earth's troubled waters for a purer spring\", \"imitative of the sigh of the waves and the cadence of oars\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "janacek-overgrown-path": {
+      "grade": 1,
+      "justification": "These are character pieces meant to describe some concrete imagery, but not pertain to water.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-14"
+    }
+  },
+  "Q02": {
+    "liszt-hungarian-rhapsody-2": {
+      "grade": 3,
+      "justification": "Csárdás-style Hungarian idiom with famously virtuosic writing (famous for folk roots and virtuosity)",
+      "description_check": "“influenced by the music heard in his youth, particularly Hungarian folk music”, “invitation for the performer to perform a cadenza”, “increasing energy and pianistic bravura”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "balakirev-islamey": {
+      "grade": 3,
+      "justification": "Oriental fantasy built on folk dance themes; notoriously difficult",
+      "description_check": "“most difficult of all piano pieces and is still one of the knucklebusters”, “popular as a virtuosic showpiece”, “influenced by Russian traditions”, “Balakirev preserved in this work are still present in folk music”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "albeniz-triana": {
+      "grade": 3,
+      "justification": "Flamenco-inspired rhythms and dense, virtuosic texture",
+      "description_check": "“accompaniment evoking flamenco guitars”, “flamenco form characteristic”, “considered one of the most challenging works”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "bartok-romanian-dances": {
+      "grade": 2,
+      "justification": "Authentic folk melodies (and in title), but not considered very virtuosic (has more simpler structures)",
+      "description_check": "“based on seven Romanian tunes from Transylvania, originally played on fiddle or shepherd's flute”, “typical dance from Romania”, “recreates Middle Eastern instruments, such as the flute”, Nothing in description about challenging or difficulty or opportunities to be virtuosic.",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-mazurka-op17-4": {
+      "grade": 2,
+      "justification": "Mazurka’s are Polish folk dances, but not considered virtuosic due to speed.",
+      "description_check": "“in the set his homesickness for Poland”, “marked Lento, ma non troppo”, “remains in a homophonic texture”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "bach-wtc1-prelude-c": {
+      "grade": 1,
+      "justification": "Neither folk or virtuosic.",
+      "description_check": "Nothing in description that suggests virtuosity (fast passages, or difficulty)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "grieg-slatter-op72": {
+      "grade": 3,
+      "justification": "Explicitly contains \"Peasant Dances\" in the title, which can be interpreted as a folk genre. Also considered to be a part of folksongs category.",
+      "description_check": "\"folksongs\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "clara-schumann-op6": {
+      "grade": 3,
+      "justification": "Overall a virtuosic work and encapsulates different movements that are folk inspired (Mazurka, Polonaise, etc)",
+      "description_check": "\"playful virtuosity\"",
+      "evidence_used": "imslp metadata, listening",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "czerny-op299": {
+      "grade": 1,
+      "justification": "This is a virtuosic piece but may not necessarily be folk inspired as it is meant more as a training / exercise piece set rather than emulating folk dances.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "schubert-d780": {
+      "grade": 1,
+      "justification": "These are more character pieces with no such semblance to folk themes and is not meant for virtuoisity.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op25-11": {
+      "grade": 2,
+      "justification": "This is meant as a piece to show off virtuosity and is written by Chopin (who has a reputation for incorporating folk themes into his music) but is not directly / does not have much indication to show that it is folk inspired.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "smetana-czech-dances": {
+      "grade": 3,
+      "justification": "The title translates to Czech Dances, which is a more direct indicator of being inspired by Czech folk music / dances.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "ravel-jeux-deau": {
+      "grade": 1,
+      "justification": "The piece focuses more on depicting impressionism and imagery (less of a show piece + no folk inspiration).",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "grieg-op43": {
+      "grade": 2,
+      "justification": "This consists of a series of various small pieces in different styles - this has a likely chance of being considered folk inspired since the titles consist of things that could allude to a more distinct culture (e.g. \"In My Homeland\"), and Grieg has a reputation of incorporating Norwegian folk elements into his music.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "haydn-hob16-52": {
+      "grade": 2,
+      "justification": "This is considered a virtuosic work written by a composer who is known to incorporate folk styles into his music.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "granados-goyescas": {
+      "grade": 3,
+      "justification": "This is a highly virtuosic work which incorporates Spanish folk elements.",
+      "description_check": "\"highly ornamented and extremely difficult to master, requiring both subtle dexterity and great power.\"",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "grieg-ballade-op24": {
+      "grade": 3,
+      "justification": "Full title contains: \"Form of Variations on a Norwegian Folk Song\" and is written by Grieg who is known to incorporate Norwegian folk elements. A ballade is also a type of dance piece.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "brahms-op118-2": {
+      "grade": 1,
+      "justification": "There doesn't seem to be anything to suggest that it is either virtuosic (since it's slower = Andante) and has no folk inspiration.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "scriabin-op8": {
+      "grade": 1,
+      "justification": "Although this piece is known for being virtuosic and having technical challenges, it does not have any folk inspiration (Scriabin is not known for incorporating folk inspiration into his music)",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "mendelssohn-op19b": {
+      "grade": 1,
+      "justification": "None of the pieces encapsulated in this series could be considered folklike and are not necessarily meant for showing off virtuosity (since it's lieders = meant to be more singing like)",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-1": {
+      "grade": 2,
+      "justification": "This is meant as a piece to show off virtuosity and is written by Chopin (who has a reputation for incorporating folk themes into his music) but is not directly / does not have much indication to show that it is folk inspired.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-12": {
+      "grade": 2,
+      "justification": "This is meant as a piece to show off virtuosity and is written by Chopin (who has a reputation for incorporating folk themes into his music) but is not directly / does not have much indication to show that it is folk inspired.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "bartok-for-children": {
+      "grade": 2,
+      "justification": "Bartok is known for incorporating folk melodies into his work, and this piece series incorporates various scenes / aspects of a folk culture, but since this series is meant \"for children\" it is not necessarily virtuosic.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "liszt-feux-follets": {
+      "grade": 2,
+      "justification": "It is very virtuosic, with fast, light passagework. It is not folk-inspired, though. The \"will-o'-the-wisps\" imagery is programmatic, and the rhythm is not very dance-like. Liszt is a suggested composer, but this isn't one of his folk-based works, such as the Hungarian Rhapsodies.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "schumann-kreisleriana": {
+      "grade": 1,
+      "justification": "It is Romantic and technically demanding, but has no folk melodies or dance rhythms, and its difficulty is about shifting moods, not showing off.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-15"
+    },
+    "mussorgsky-pictures": {
+      "grade": 3,
+      "justification": "It is large, demanding and virtuosic. It also draws on Russian national style, with modal, bell-like and folk-tinged themes.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "schubert-wanderer": {
+      "grade": 1,
+      "justification": "It is early Romantic and virtuosic. It is not folk-inspired, and it is mostly Classical-Romantic formal writing.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "janacek-overgrown-path": {
+      "grade": 2,
+      "justification": "It is strongly rooted in Moravian folk song. It is mostly intimate and lyrical, though, and not meant to show off technique.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "dvorak-humoresques": {
+      "grade": 2,
+      "justification": "",
+      "description_check": "It has Czech and Slavic folk character, with dance-like rhythms and tuneful melodies, but generally not very virtuosic or has the appearance of as a show-off type of piece.",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    }
+  },
+  "Q03": {
+    "beethoven-op31-2": {
+      "grade": 3,
+      "justification": "Agitated, minor-key character with a storm nickname",
+      "description_check": "“beyond mere foul weather”, “expanding into a haunting \"storm\" in which the peacefulness is lost”, “extensive passages of turmoil”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-etude-op25-11": {
+      "grade": 3,
+      "justification": "Relentless, swirling figuration; the nickname is not Chopin’s",
+      "description_check": "“Winter Wind is considered one of the most difficult”, “tumultuous cascades of semiquaver-tuplets”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-etude-op10-12": {
+      "grade": 3,
+      "justification": "Furious left-hand passagework and dramatic minor key",
+      "description_check": "“Bombardment”, “long, loud descending runs”, “main appassionato melody”, “great drama with few moments of respite”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op27-2": {
+      "grade": 2,
+      "justification": "Stormy finale (Presto agitato), but the famous first movement is calm",
+      "description_check": "Movements = Presto agitato in IMSLP, “many fast arpeggios/broken chords”, “unbridled in its representation of emotion”, “ferocity”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-nocturne-op9-2": {
+      "grade": 1,
+      "justification": "Calm and lyrical, in a major key",
+      "description_check": "“a legato melody, mostly played piano (quietly), containing graceful upward leaps”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "mozart-k545": {
+      "grade": 1,
+      "justification": "Light, major key, no intensity",
+      "description_check": "“a little piano sonata for beginners”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op111": {
+      "grade": 3,
+      "justification": "Contains keyword \"appassionato\" and is considered a stormy work in its first movement.",
+      "description_check": "\"stormy in expression\", \"evokes a sense of dramatic intensity, passion, and perhaps struggle\", \"Allegro con brio ed appassionato\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "beethoven-op13": {
+      "grade": 3,
+      "justification": "The Pathetique (nickname) sonata is known for being an emotionally tragic and intense piece.",
+      "description_check": "\"aggressive rocket theme\", \"piece of intense emotional expression\"",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "balakirev-islamey": {
+      "grade": 3,
+      "justification": "It is a ferocious fantasy with dense, thundering textures. It is is considered one of the hardest piano pieces, and its driving, tumultuous energy fits \"violent\" well.",
+      "description_check": "\"considered the most difficult of all piano pieces and is still one of the knucklebusters\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "schumann-kreisleriana": {
+      "grade": 2,
+      "justification": "Several movements are agitated and passionate, especially the stormy, urgent opening and the fast, restless movements. Other movements are lyrical and tender.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "bartok-allegro-barbaro": {
+      "grade": 3,
+      "justification": "It is percussive, pounding and aggressive, with hammering chords, and the title itself says \"barbaric\".",
+      "description_check": "\"agitated energy and restless movement\"",
+      "evidence_used": "score, imslp metadata, wikipedia, listening",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "bach-partita-2": {
+      "grade": 1,
+      "justification": "This is a Baroque dance suite with controlled, balanced writing, not stormy or angry (rather reserved instead).",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "franck-prelude-choral-fugue": {
+      "grade": 2,
+      "justification": "It has dark, dramatic and intense passages, and the climaxes are turbulent, but there is also meditative aspects as well.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "mendelssohn-op19b": {
+      "grade": 1,
+      "justification": "These are mostly lyrical, song-like miniatures - mostly gentle pieces.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "grieg-ballade-op24": {
+      "grade": 2,
+      "justification": "It is a dark, tragic set of variations in G minor that builds to turbulent, dramatic episodes, but it is sad/depressing than thundering.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "ravel-valses-nobles": {
+      "grade": 1,
+      "justification": "They are elegant, hazy and nostalgic waltzes. Some passages are dissonant, but none is considered stormy.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-16"
+    },
+    "scriabin-op8": {
+      "grade": 3,
+      "justification": "Includes the famously tempestuous No. 12 in D-sharp minor (\"Patetico\"). It is thunderous and anguished, and the passion is intense and dense throughout. Has a dramatic texture.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-16"
+    },
+    "chopin-ballade-1": {
+      "grade": 3,
+      "justification": "It is in G minor, has a tragic, stormy character, and builds to a violent, headlong coda.Classic example of the \"tumultuous\" quality.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-16"
+    }
+  },
+  "Q04": {
+    "chopin-etude-op10-1": {
+      "grade": 3,
+      "justification": "Titled étude; arpeggio study for the right hand",
+      "description_check": "“study for solo piano” “study in reach and arpeggios focuses on stretching the fingers of the right hand”, Genre category = Studies in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "liszt-feux-follets": {
+      "grade": 3,
+      "justification": "Titled étude; focused on rapid repeated-note and double-note technique",
+      "description_check": "Genre category = Studies in IMSLP, “rapid double-note passages in the right hand”, “chromatic-like scales”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "czerny-op299": {
+      "grade": 3,
+      "justification": "A pedagogical collection of technical studies",
+      "description_check": "Genre category = Studies in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-prelude-op28-16": {
+      "grade": 2,
+      "justification": "Titled prelude, but a fast perpetual-motion piece that functions as an étude",
+      "description_check": "“sixteenth notes in around a minute at a presto con fuoco tempo”, Genre category ≠ Studies in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-nocturne-op9-2": {
+      "grade": 1,
+      "justification": "Lyrical piece, not built around a technical problem",
+      "description_check": "Genre category ≠ Studies in IMSLP, “considerable rhythmic freedom”, nothing in desc. about technical challenges",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-etude-op25-11": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "alkan-op39": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "chopin-etude-op10-12": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "scriabin-op8": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "chaminade-op35": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 3,
+      "justification": "The title contains Etude and is classified as a studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "bach-french-suite-5": {
+      "grade": 1,
+      "justification": "This is a multimovement dance suite - not titled as a study or could be used as one.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "chopin-barcarolle": {
+      "grade": 1,
+      "justification": "Not really a study/exercise worthy piece since this is a substantial, complex piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "chopin-berceuse": {
+      "grade": 2,
+      "justification": "Not considered an etude or study but can work as one because contains repetitive / variations of a pattern.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "liszt-liebestraume": {
+      "grade": 1,
+      "justification": "This is a series of nocturnes, which are more emotional/substantial pieces meant to be expressive, not just studied.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "albeniz-suite-espanola": {
+      "grade": 1,
+      "justification": "These are a collection of character pieces from Spanish regions, where each movement is meant to depict a different style/mood. Because it's meant to evoke more expressions / emotions beyond the score, it is not really a study.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    }
+  },
+  "Q05": {
+    "debussy-estampes": {
+      "grade": 3,
+      "justification": "Core impressionist writing, including pentatonic and gamelan-like color in “Pagodes”",
+      "description_check": "Genre = Impressionism in Wiki, “often described as impressionistic” Piece Style=Early 20th century in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "debussy-cathedrale-engloutie": {
+      "grade": 3,
+      "justification": "Parallel chords and modal harmony evoking a sunken cathedral",
+      "description_check": "“prelude is an example of Debussy's musical impressionism” Piece Style=Early 20th century in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "satie-gymnopedie-1": {
+      "grade": 2,
+      "justification": "Contemporary with and often grouped with impressionism, but sparse and distinct in style. Erik Satie is considered to be on the earlier side / precursor to impressionism (not really a part of the movement but inspired it)",
+      "description_check": "“atmospheric pieces”, “pieces use deliberate, but mild, dissonances against the harmony”, “performance instructions, which are to play each piece \"painfully\" (douloureux), \"sadly\" (triste), or \"gravely\" (grave)”. Piece Style=Early 20th century in IMSLP",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "brahms-op118-2": {
+      "grade": 1,
+      "justification": "Late Romantic, functional harmony",
+      "description_check": "Nothing in description or genre about impressionism and is not Contemporary.",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "debussy-plus-que-lente": {
+      "grade": 2,
+      "justification": "During this time Debussy was at his peak impressionist period, but it's more stylized as a waltz.",
+      "description_check": "\"reaction to the vast influence of the slow waltz in France's social atmospheres\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "ravel-jeux-deau": {
+      "grade": 3,
+      "justification": "This is one of the more popular impressionist works due to its parallel chord writing.",
+      "description_check": "\"Jeux d'eau has a claim to being the first example of impressionism in piano music\"",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "beach-op15": {
+      "grade": 1,
+      "justification": "Evocative title but style seems most similar to Romantic style compositions (whereas impressionism is more a Contemporary style)",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "debussy-reflets-dans-leau": {
+      "grade": 3,
+      "justification": "Evocative water-themed title, with parallel chords; also written by Debussy (key impressionist composer)",
+      "description_check": "\"LLM = characteristic of Debussy’s Impressionistic style\"",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "debussy-isle-joyeuse": {
+      "grade": 3,
+      "justification": "Evocative titles and in appropriate time range by a staple impressionist composer; also uses modal/whole tone scales",
+      "description_check": "\"material based on the whole-tone scale, the Lydian mode and the diatonic scale\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "faure-barcarolle-1": {
+      "grade": 2,
+      "justification": "Faure is considered a bridge between more Romantic styles to the French Impressionism movement.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "albeniz-triana": {
+      "grade": 2,
+      "justification": "Influenced by Debussy and considered an impressionist work but does not have as much obvious traits as the genre (like whole tone / modal scales, has a more tonal structure)",
+      "description_check": "\"Stylistically, this suite falls squarely in the school of Impressionism\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "ravel-valses-nobles": {
+      "grade": 2,
+      "justification": "In appropriate time period and written by composer known to compose impressionist music but Schubert-inspired waltz (which could lean more into romantic style)",
+      "description_check": "\"chosen in homage to Franz Schubert\", \"contains an eclectic blend of Impressionist and Modernist music\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "satie-gnossiennes": {
+      "grade": 2,
+      "justification": "Erik Satie is considered to be on the earlier side / precursor to impressionism (not really a part of the movement but inspired it). Experimentalist with form though",
+      "description_check": "",
+      "evidence_used": "prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "ravel-pavane": {
+      "grade": 2,
+      "justification": "The time period and composer is associated with the impressionist movement as well as having an evocative title, but this an earlier work that utilizes more tonal harmonies.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    }
+  },
+  "Q06": {
+    "chopin-nocturne-c-sharp-minor": {
+      "grade": 3,
+      "justification": "Minor key, marked Lento con gran espressione",
+      "description_check": "IN IMSLP: Key = C sharp minor, Alt Title = Lento con gran espressione (slowly with great expression)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-prelude-op28-4": {
+      "grade": 3,
+      "justification": "Minor key, marked Largo",
+      "description_check": "IN IMSLP: Movement/Sections = 4. Largo (E minor) (slowly)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op27-2": {
+      "grade": 2,
+      "justification": "First movement is slow and in C-sharp minor, but the sonata as a whole is not slow",
+      "description_check": "IN IMSLP: Key = C sharp minor, Movement = adagio sostenuto in C# minor (slow and sustained)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 1,
+      "justification": "Minor key but marked Presto",
+      "description_check": "IN IMSLP: Section = 4. Etude in C-sharp minor, 'Torrent' (in score: Tempo = Presto)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-nocturne-op9-2": {
+      "grade": 1,
+      "justification": "Slow but in a major key",
+      "description_check": "IMSLP: Section = 2. Andante (E-flat major) (at a walking pace)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 1,
+      "justification": "Although only some of the movements are minor or slow, none contain a movement that is both.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "mozart-k545": {
+      "grade": 1,
+      "justification": "Although there is a slow (andante) movement, all of the movements in these piece are major.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "beethoven-op13": {
+      "grade": 2,
+      "justification": "There are multiple movements to this piece, which entail both slower (grave, adagio) speeds and minor keys (1 and 3 movement)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "liszt-hungarian-rhapsody-2": {
+      "grade": 2,
+      "justification": "This piece consists of mixed tempos (slow vs fast parts) but is overall in a minor key.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "rachmaninoff-op23": {
+      "grade": 2,
+      "justification": "This is a series of smaller pieces made up of mixed tempos and mixed keys.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-prelude-op28-16": {
+      "grade": 1,
+      "justification": "this piece is in a minor key but the entire work is considered fast.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-prelude-op28-20": {
+      "grade": 3,
+      "justification": "The entire work is considered slow (Largo) and in a minor key (C minor)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-mazurka-op17-4": {
+      "grade": 3,
+      "justification": "This piece has a slow tempo (lento) and is in A minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-12": {
+      "grade": 1,
+      "justification": "This piece is in a minor key but is considered fast (allegro con fuoco = fast with fury)",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "debussy-cathedrale-engloutie": {
+      "grade": 2,
+      "justification": "This piece doesn't have an explicit key (normal for contemporary / late romantic works) but most of it is in a general C major theme with a some minor key sections. However, most of the piece is generally of a calmer/slower tempo.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-sonata-2": {
+      "grade": 2,
+      "justification": "This piece consists of movements that are both slow (Piu lento, marche funebre) and minor (B flat minor).",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "mendelssohn-op19b": {
+      "grade": 2,
+      "justification": "This has multiple works in both slow speeds (Andante) and minor keys.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "dvorak-humoresques": {
+      "grade": 2,
+      "justification": "Only one movement contains mixed tempos and in minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "ravel-miroirs": {
+      "grade": 2,
+      "justification": "These are made up of multiple movements, only some of which are minor and slow.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "chopin-ballade-1": {
+      "grade": 2,
+      "justification": "The piece is overall in a minor and starts out slow, but it eventually becomes faster.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "liszt-sonata": {
+      "grade": 2,
+      "justification": "This piece starts out slow and in a minor key, but it varies in tempo throughout the piece.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "bartok-for-children": {
+      "grade": 2,
+      "justification": "These are made up of multiple movements, only some of which are minor and slow.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "beethoven-op31-2": {
+      "grade": 2,
+      "justification": "These are made up of multiple movements, only some of which are minor and slow.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "alkan-op39": {
+      "grade": 2,
+      "justification": "These are made up of multiple movements, only some of slow (adagio, andantino). All of them however are in minor keys.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "debussy-plus-que-lente": {
+      "grade": 1,
+      "justification": "This is considered to be in a major key (G-flat major).",
+      "description_check": "",
+      "evidence_used": "prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "ravel-sonatine": {
+      "grade": 1,
+      "justification": "None of the movements are particularly slow.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "chopin-etude-op25-11": {
+      "grade": 2,
+      "justification": "This is in a minor key but only one line is slow (the rest is fast with vigor)",
+      "description_check": "",
+      "evidence_used": "score",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-17"
+    },
+    "rachmaninoff-op3": {
+      "grade": 2,
+      "justification": "These are made up of multiple movements, only some of which are minor and slow.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "chaminade-op35": {
+      "grade": 1,
+      "justification": "Although only some of the movements are minor or slow, none contain a movement that is both.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "smetana-czech-dances": {
+      "grade": 1,
+      "justification": "Although only some of the movements are minor or slow, none contain a movement that is both.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "beethoven-op2-1": {
+      "grade": 1,
+      "justification": "Although only some of the movements are minor or slow, none contain a movement that is both.",
+      "description_check": "",
+      "evidence_used": "",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "beethoven-op111": {
+      "grade": 1,
+      "justification": "Although only some of the movements are minor or slow, none contain a movement that is both.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "ravel-gaspard": {
+      "grade": 2,
+      "justification": "Contains multiple movements but at least is minor and slow (tres lent in e flat minor)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "beethoven-fur-elise": {
+      "grade": 1,
+      "justification": "This tempo is considered more \"moderate\" than slow, but it is in a minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-17"
+    },
+    "grieg-ballade-op24": {
+      "grade": 2,
+      "justification": "This piece is in a minor key, but it switches between slower and faster tempos.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    },
+    "satie-gnossiennes": {
+      "grade": 2,
+      "justification": "It contains many movements in a slow tempo and in minor keys (although not strictly adhering to a specific tonal key structure).",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-17"
+    }
+  },
+  "Q07": {
+    "chopin-waltz-op64-2": {
+      "grade": 3,
+      "justification": "Titled waltz",
+      "description_check": "Genre category = Waltzes, Dances in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "ravel-valses-nobles": {
+      "grade": 3,
+      "justification": "Titled waltz (valse = waltz in french) series",
+      "description_check": "Genre category = Waltzes, Dances in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "debussy-plus-que-lente": {
+      "grade": 3,
+      "justification": "Titled waltz (valse)",
+      "description_check": "Genre category = Waltzes, Dances in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "schubert-d783": {
+      "grade": 1,
+      "justification": "Triple meter (waltz are typically in 3) and eases into a Waltz",
+      "description_check": "Genre category = Eccosaises, Dances in IMSLP, in score = time signature in 3.",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-polonaise-op53": {
+      "grade": 1,
+      "justification": "Triple meter, but polonaise ≠ waltz",
+      "description_check": "Genre category = Polonaises Dances in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-etude-op25-11": {
+      "grade": 1,
+      "justification": "Not in triple meter or categorized/resembling a Waltz.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-ballade-1": {
+      "grade": 2,
+      "justification": "Work is in triple meter / resembles a dance (ballade derives from dance but does not necessarily mean a dance song).",
+      "description_check": "",
+      "evidence_used": "score",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-berceuse": {
+      "grade": 2,
+      "justification": "Work is in triple meter and arises from around the time waltzes were written, but is not directly considered a waltz (this is a lullaby).",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-barcarolle": {
+      "grade": 2,
+      "justification": "This in triple meter and may not necessarily be a dance song, but it is considered a folk/romantic song.",
+      "description_check": "",
+      "evidence_used": "score",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-1": {
+      "grade": 1,
+      "justification": "This is neither in triple meter or considered a dance movement.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 1,
+      "justification": "This is neither in triple meter or considered a dance movement.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-12": {
+      "grade": 1,
+      "justification": "This is neither in triple meter or considered a dance movement (it's too virtuosic)",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    }
+  },
+  "Q08": {
+    "mozart-k331": {
+      "grade": 3,
+      "justification": "Mozart piano sonata from the Classical period",
+      "description_check": "Composer = Mozart in IMSLP and Wiki, Style = Classical period in wiki and IMSLP, Form = Sonata in Wiki, Genre Category = Sonata in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "mozart-k545": {
+      "grade": 3,
+      "justification": "Mozart piano sonata",
+      "description_check": "Composer = Mozart in IMSLP and Wiki, Style = Classical period in wiki and IMSLP, Form = Sonata in Wiki, Genre Category = Sonata in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op2-1": {
+      "grade": 3,
+      "justification": "Early Beethoven sonata in Classical style",
+      "description_check": "Style = Classical period in Wiki and IMSLP, Form = Sonata in Wiki, Genre Category = Sonata in IMSLP, Composer = Beethoven in IMSLP and Wiki",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op111": {
+      "grade": 2,
+      "justification": "Right composer and era, but a late work of Beethoven's often seen as leaving the Classical style",
+      "description_check": "Composer = Beethoven in Wiki and IMSLP, “work entered the repertoire of leading pianists only in the second half of the 19th century”, genre category = Sonata in IMSLP, Piece Style = Romantic in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-sonata-2": {
+      "grade": 1,
+      "justification": "A sonata, but Romantic and by a different composer",
+      "description_check": "Form = piano sonata in Wiki and in genre in IMSLP, but composer ≠ Beethoven or Mozart, Piece Style = Romantic in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "haydn-hob16-52": {
+      "grade": 1,
+      "justification": "Classical sonata, but wrong composer",
+      "description_check": "Composer ≠ Beethoven or Mozart in IMSLP + Wiki, Piece Style = Classical in IMSLP, Form = Sonata in Wiki, Genre Category = Sonata in IMSLP",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-fur-elise": {
+      "grade": 2,
+      "justification": "Written by Beethoven but is not a sonata.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "chopin-funeral-march": {
+      "grade": 1,
+      "justification": "Not written in the classical era or by Mozart or Beethoven.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 2,
+      "justification": "Written by Beethoven in the classical era, but not a piano sonata.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-14"
+    },
+    "beethoven-op27-2": {
+      "grade": 3,
+      "justification": "This is a Piano Sonata written by Beethoven - from his middle period, but still within the classical era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "beethoven-op13": {
+      "grade": 3,
+      "justification": "This is a classical era piano sonata written by Beethoven",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "mozart-k397": {
+      "grade": 2,
+      "justification": "This is a classical piece written by Mozart, but it's not considered a piano sonata.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "beethoven-op31-2": {
+      "grade": 3,
+      "justification": "This is a middle era Beethoven Piano Sonata, but still considered within the Classical era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    },
+    "beethoven-op53": {
+      "grade": 3,
+      "justification": "This is a middle era Beethoven Piano Sonata, but still considered within the Classical era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-14"
+    }
+  },
+  "Q09": {
+    "chopin-prelude-op28-20": {
+      "grade": 3,
+      "justification": "About a minute and a half; slow, solemn chords in Largo",
+      "description_check": "“dubbed the \"Funeral March\" by Hans von Bülow”, “Lament bass”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-prelude-op28-4": {
+      "grade": 3,
+      "justification": "Short, slow, mournful; associated with Chopin’s own funeral",
+      "description_check": "“played at his funeral”, “only one page long”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "liszt-lugubre-gondola": {
+      "grade": 3,
+      "justification": "Title translates to The Mournful/Somber Gondola. Context is Wagner’s funeral. About 4 pages.",
+      "description_check": "“the long funeral procession to Bayreuth began with the funeral gondola to Venice's Santa Lucia railway station. Liszt was by now almost certainly considering the piece to be a Wagner memorial”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "chopin-funeral-march": {
+      "grade": 2,
+      "justification": "Funereal in character, but about ten minutes, with a stormy middle section",
+      "description_check": "“Marche funèbre” = Movement 3 in IMSLP and Wiki, 8-9min = Wiki",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "schumann-traumerei": {
+      "grade": 2,
+      "justification": "Short and slow, but dreamy (major key). About 3 min.",
+      "description_check": "“became known as mourning music”. key=Fmajor (wiki)",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-fur-elise": {
+      "grade": 1,
+      "justification": "This has no funereal association, either musically or description / critic-wise, although it is somewhat short.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-16"
+    },
+    "ravel-pavane": {
+      "grade": 3,
+      "justification": "The title translates \"Pavane for a Dead Princess\" and the work is short (72 bars). A pavane is a \"slow processional dance\".",
+      "description_check": "\"slow processional dance\"",
+      "evidence_used": "imslp metadata, wikipedia, listening",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-16"
+    },
+    "tchaikovsky-seasons": {
+      "grade": 1,
+      "justification": "These are a series of short character pieces, but none of them are attributed to a funeral sounding work (more associated with imagery from months of the year).",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-16"
+    },
+    "ravel-tombeau": {
+      "grade": 3,
+      "justification": "This is a series of short pieces, each of which are in memoriam / funereal in nature. Some are in minor keys and some are in slower tempos.",
+      "description_check": "\"Each movement is dedicated to the memory of a friend of the composer\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-16"
+    },
+    "schubert-d899": {
+      "grade": 2,
+      "justification": "In C minor and dotted / repeated rhythm is reminiscent of march like tempo, but not explicitly funereal and is part of a series of impromptus.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, listening",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "bach-wtc1-prelude-c": {
+      "grade": 1,
+      "justification": "Major key and not funereal in style or description (not emotionally expressive).",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "mendelssohn-op19b": {
+      "grade": 1,
+      "justification": "Minor key songs are more reflective in nature and nothing to suggest in either style or description/reputation that this is funereal in mood.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-sonata-2": {
+      "grade": 2,
+      "justification": "Contains \"funeral march\" movement (but is still part of a larger work)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-15": {
+      "grade": 1,
+      "justification": "Meant to be more reminiscent of nature sounds (rain drop) and more reflective/dreamlike in nature. Nothing in description to suggest mournful/funeral-like character.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-16": {
+      "grade": 1,
+      "justification": "It's heavy / dark, but its tempo (fast with fury) makes it more intense and stormy rather a more steady / depressing atmosphere.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "ravel-gaspard": {
+      "grade": 2,
+      "justification": "2nd movement is supposed to depict a hanged man on the \"gibet\" with bells in background (repeated notes) and is played very slowly. Mournful in nature.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op3": {
+      "grade": 2,
+      "justification": "This contains multiple pieces but one piece is Elegie (poem/song that expresses grief) - played slowly.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "franck-prelude-choral-fugue": {
+      "grade": 1,
+      "justification": "Although it has elements like a minor key / solemn mood, there is nothing in the description that depicts a mournful / funereal description as it is meant more as a spiritual work.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "satie-gnossiennes": {
+      "grade": 1,
+      "justification": "Slower pieces are more reflective in nature / melancholic and nothing to suggest in either style or description/reputation that this is funereal in mood.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "bartok-for-children": {
+      "grade": 1,
+      "justification": "These are mostly a collection of folk songs - some might be slow and minor and/or march like but nothing in description of titles (which are already suggestive) resembling a funeral state.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 1,
+      "justification": "Late, varied character pieces, mostly lyrical or playful. None are funereal.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "schubert-d780": {
+      "grade": 1,
+      "justification": "Short pieces, some wistful but none have a funereal or march-like character.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "alkan-op39": {
+      "grade": 2,
+      "justification": "Contains a funeral march movement but is part of a larger work.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "debussy-suite-bergamasque": {
+      "grade": 1,
+      "justification": "None of the movements are meant to be mournful.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op2-1": {
+      "grade": 1,
+      "justification": "One of Beethoven's earlier works, which lies more in the Classical era, which is aligned more with being serious but not necessarily too emotionally expressive. This also has no associated funereal description or atmosphere in its score.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "brahms-op117": {
+      "grade": 2,
+      "justification": "Each piece aligns very strongly with a mournful atmosphere but doesn't necessarily align with a funeral sound (e.g. marching like in a procession).",
+      "description_check": "\"These character pieces were described by the critic Eduard Hanslick as \"monologues\". Brahms's biographer Walter Niemann calls them \"thoroughly personal and subjective\", striking a \"pensive, graceful, dreamy, resigned, and elegiac note\".[1]\", \"three lullabies of my grief\"",
+      "evidence_used": "score, wikipedia, listening",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    }
+  },
+  "Q10": {
+    "schumann-kinderszenen": {
+      "grade": 3,
+      "justification": "Short pieces with descriptive titles. Title contains “scenes” (translates to Scenes of Childhood)",
+      "description_check": "IMSLP: Movements contains descriptive titles. Individual pieces are short. “thirty small, droll things”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "grieg-op65": {
+      "grade": 3,
+      "justification": "Short mood and scene pieces.",
+      "description_check": "IMSLP: Movements contains descriptive titles. Individual pieces are short. “66 short pieces for solo piano”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "schubert-d780": {
+      "grade": 2,
+      "justification": "Short mood pieces, but without descriptive titles",
+      "description_check": "“six short pieces”, IMSLP=multiple short movements with only tempo as description",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "beethoven-op13": {
+      "grade": 1,
+      "justification": "Multi-movement work (longer) and more abstract (does not fit definition of a character piece) and movement titles are just tempos/key signatures.",
+      "description_check": "Nothing in descriptions that suggests that the movements evoke particular characters/scenes.",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations",
+      "date": "2026-12-14"
+    },
+    "joplin-entertainer": {
+      "grade": 2,
+      "justification": "This is a single piece with a descriptive title, but generally not considered a character piece since its a standalone piece. It's also considered more Contemporary.",
+      "description_check": "",
+      "evidence_used": "prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 2,
+      "justification": "It is a short, mood focused piece with an associated descriptive title and is part of a series of etudes which may have similar descriptive titles. However, these are not titles written by the composer.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "liszt-feux-follets": {
+      "grade": 3,
+      "justification": "This is a short piece that is part of a series of etudes, most of which are given descriptive titles by the composer.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "schumann-kreisleriana": {
+      "grade": 3,
+      "justification": "These are widely considered as character pieces, but do not have titles associated with each smaller movement, although the general title for the program is meant to encapsulate the character of the entire work.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "schumann-carnaval": {
+      "grade": 3,
+      "justification": "This is considered a series of character pieces - it contains a descriptive title for not only the overall work but the shorter individual pieces this consists of.",
+      "description_check": "\" subtitled Scènes mignonnes sur quatre notes (Little Scenes on Four Notes)\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-15"
+    },
+    "chopin-prelude-op28-4": {
+      "grade": 1,
+      "justification": "This is a short piece (prelude) without a descriptive title that is not necessarily mood focused and is comparatively abstract compared to other preludes that have a more imaginative/descriptive reputation.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "brahms-op117": {
+      "grade": 2,
+      "justification": "Although not necessarily given descriptive titles, this work is considered as a character piece since a lullaby theme prevails the piece and is accompanied by a ballad in the score to denote the overall character of the pieces.",
+      "description_check": "\"They show Brahms's interest in lullaby; in particular, Brahms told a friend that they were \"three lullabies of my grief\".\", \"It is prefaced in the score by two lines from an anonymous Scottish ballad, \"Lady Anne Bothwell's Lament\", translated to German by Johann Gottfried Herder\"",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-15"
+    },
+    "scarlatti-k141": {
+      "grade": 1,
+      "justification": "This is a multi movement work in a more abstract form of a piano sonata.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 1,
+      "justification": "This lacks descriptive titles / a descriptive character associated with the overall or individual pieces.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-15"
+    },
+    "beethoven-op27-2": {
+      "grade": 1,
+      "justification": "This is not considered a character piece but rather fits into the sonata genre.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "grieg-slatter-op72": {
+      "grade": 2,
+      "justification": "While it is a series of short dances, this fits more into a dancelike/folk category rather than a character piece since it doesn't describe a clear character/mood.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op23": {
+      "grade": 2,
+      "justification": "Part of series of short pieces with its own unique mood but Prelude makes the titles more generic / not concrete.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "brahms-op118-2": {
+      "grade": 2,
+      "justification": "Single movement work (part of Six Pieces series) focusing on a specific atmosphere/mood.",
+      "description_check": "",
+      "evidence_used": "wikipedia, listening",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "clara-schumann-op6": {
+      "grade": 2,
+      "justification": "Set of short pieces in different Romantic genres but no clear / evocative program titles.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op3": {
+      "grade": 3,
+      "justification": "Set of fantasy pieces each with a particular/evocative title that conveys a specific atmosphere (elegy, melody, serenade, etc).",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "mozart-k397": {
+      "grade": 2,
+      "justification": "Fantasia is comprised of incredibly small movements, signified by the tempo changes. Each indicates a change in character but is named according to tempo rather than character (very Classical era style).",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "schubert-d899": {
+      "grade": 2,
+      "justification": "Multiple mood driven pieces (Romantic period), each of which are somewhat short (6-7 pages) but the titles are generic",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "janacek-overgrown-path": {
+      "grade": 3,
+      "justification": "Each piece is extremely short and explicitly named as a particular scene in nature.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chaminade-op35": {
+      "grade": 2,
+      "justification": "Comprised of multiple short pieces characterized /titled by their tempos, but this is considered a generic title (not explicitly descriptive in regards to mood/image).",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "satie-gnossiennes": {
+      "grade": 2,
+      "justification": "Short single mood atmospheric pieces but titled by tempo, which is generic.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    }
+  }
+}

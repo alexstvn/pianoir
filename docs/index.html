@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PianoIR · Style Search for Piano Scores</title>
+  <meta name="description" content="Retrieving solo piano works from IMSLP by natural-language descriptions of musical style.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/PianoIcon.png">
+</head>
+<body>
+<main>
+  <div class="wrap hero">
+    <h1>Finding piano music by <em>what it sounds like</em></h1>
+    <p class="lede">Ask for <i>“water imagery”</i> or <i>“folk-inspired, virtuosic pieces”</i> and get a ranked list of
+      solo piano scores from <a href="https://imslp.org">IMSLP</a>. Metadata alone rarely says a piece is “stormy” or
+      “dreamy”, so this project measures how much each kind of added evidence helps: Wikipedia text
+      and descriptions of the score pages written by multimodal models.</p>
+    <div class="staff" aria-hidden="true"></div>
+  </div>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Try it: sample queries</h2>
+      <p class="muted">This is a replay of the Python pipeline (<code>python -m pianoir search</code>) using its exported
+        results. Pick a query, then switch between retrieval runs to compare how each kind of evidence changes the ranking.
+        Badges show relevance grades (1–3) once a result has been judged.</p>
+
+      <div class="demo-picker">
+        <div class="label">[ SELECT A SAMPLE QUERY ]</div>
+        <div id="qbtns"></div>
+      </div>
+
+      <div class="terminal" id="term" aria-live="polite">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><span class="dim"># choose a query above</span></pre>
+      </div>
+
+      <div id="demo-detail" hidden>
+        <div class="runbar" id="runbar"></div>
+        <p class="narrative" id="narr"></p>
+        <p class="small muted" id="qstats"></p>
+        <div class="cards" id="cards"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>How it’s built: one layer of evidence at a time</h2>
+      <p class="muted">Each stage adds a new source of evidence, re-runs the same queries, pools the new results, and
+        judges them, so every comparison uses the same queries and relevance scale.</p>
+      <div class="grid-4" id="stages"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap grid-2">
+      <div>
+        <h2>Run it yourself</h2>
+        <p class="muted">Everything is stored as plain files in the repository. You don’t need a database or any
+          accounts for the metadata and Wikipedia stages.</p>
+<pre class="terminal"><span class="prompt">$</span> git clone &lt;this repo&gt; &amp;&amp; cd FinalProject
+<span class="prompt">$</span> pip install -r requirements.txt
+<span class="prompt">$</span> python -m pianoir status
+<span class="prompt">$</span> python -m pianoir search --query "water imagery"
+<span class="prompt">$</span> python -m pianoir evaluate</pre>
+      </div>
+      <div>
+        <h2>What’s here</h2>
+        <ul>
+          <li><a href="explore.html">Explore</a>: live BM25F search in your browser over the same document fields, with field weights you can adjust.</li>
+          <li><a href="reports.html">Reports</a>: query types, narratives, judged results with justifications, and metrics for each run and query category.</li>
+          <li><a href="add.html">Add a score</a>: look up any IMSLP work, pick its best score, and export a JSON record + PDF pair for the dataset.</li>
+        </ul>
+        <p class="small muted" id="counts"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
