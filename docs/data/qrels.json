@@ -159,6 +159,22 @@
       "evidence_used": "wikipedia",
       "first_judged_in": "judge-ui:multimodal",
       "date": "2026-12-14"
+    },
+    "ravel-tombeau": {
+      "grade": 1,
+      "justification": "No association with water in its description or program.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "beach-op15": {
+      "grade": 1,
+      "justification": "No association of water in its program.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
     }
   },
   "Q02": {
@@ -393,6 +409,94 @@
       "evidence_used": "score, imslp metadata, wikipedia",
       "first_judged_in": "judge-ui:wikipedia",
       "date": "2026-12-15"
+    },
+    "schubert-d783": {
+      "grade": 3,
+      "justification": "Title explicitly refers to dances / country dances which coincides with folk theme / definition.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "debussy-estampes": {
+      "grade": 1,
+      "justification": "This is more an impressionistic work rather than folk inspired.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "grieg-op65": {
+      "grade": 3,
+      "justification": "Grieg is known for incorporating more folk elements and this work seems centered around imagery that could use folk inspired elements.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "liszt-lugubre-gondola": {
+      "grade": 2,
+      "justification": "Liszt is associated with folk inspired works, and this piece can be more associated with italian folk / tradition (gondola songs)",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "ravel-sonatine": {
+      "grade": 1,
+      "justification": "Nothing to suggest a folk inspired movement.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-18"
+    },
+    "debussy-reflets-dans-leau": {
+      "grade": 1,
+      "justification": "Impressionist water imagery with demanding but atmospheric writing. There's no dance rhythm or folk melody.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia, listening",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-16": {
+      "grade": 1,
+      "justification": "Highly virtuosic but abstract in the sense that there's no allusion to folk music (unlike a Chopin mazurka)",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 1,
+      "justification": "A pure virtuoso étude of rapid passagework in both hands, with no folk or dance character.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "ravel-tombeau": {
+      "grade": 2,
+      "justification": "Includes dance forms, which can be attributed to folk inspiration and is considered virtuosic due to Toccata.",
+      "description_check": "\"a forlane (an Italian folk dance)\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-polonaise-op53": {
+      "grade": 3,
+      "justification": "Polonaises are known to be not only virtuosic but one of Chopin's main folk-inspired works.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "liszt-annees-1": {
+      "grade": 2,
+      "justification": "The movements within the piece draw upon Swiss folk themes, but not as virtuosic as some of the movements are more reflective / meant to convey particular moods.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-18"
     }
   },
   "Q03": {
@@ -539,6 +643,54 @@
       "evidence_used": "score, wikipedia, prior knowledge",
       "first_judged_in": "judge-ui:multimodal",
       "date": "2026-12-16"
+    },
+    "scarlatti-k141": {
+      "grade": 1,
+      "justification": "This is a Baroque work, thus is rather restrained emotionally.",
+      "description_check": "",
+      "evidence_used": "prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "satie-gnossiennes": {
+      "grade": 1,
+      "justification": "This is a series of experimentalist works, which is very freeform, but there's is nothing programmatic or structurally to suggest a stormy nature.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-etude-op10-4": {
+      "grade": 3,
+      "justification": "Torrest = nickname that suggests a violent/intense nature of the piece.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-16": {
+      "grade": 3,
+      "justification": "\"hades\" = another nickname that suggests a violent nature in combination with the tempo meaning \"fast with fury\"",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-sonata-2": {
+      "grade": 3,
+      "justification": "No programmatic notes to suggest a stormy piece, but it is noted how difficult and intense the first movement can be and there are tempo markings like agitato that suggest an angry nature.",
+      "description_check": "",
+      "evidence_used": "wikipedia, listening, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "schumann-carnaval": {
+      "grade": 1,
+      "justification": "Nothing in the program that suggests an angry or tumultuous movement.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
     }
   },
   "Q04": {
@@ -669,6 +821,94 @@
       "evidence_used": "wikipedia, prior knowledge",
       "first_judged_in": "judge-ui:wikipedia",
       "date": "2026-12-17"
+    },
+    "rachmaninoff-op3": {
+      "grade": 1,
+      "justification": "This is a set of more ambitious solo pieces rather than being considered for piano studies.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "scarlatti-k141": {
+      "grade": 1,
+      "justification": "This is a piano sonata, which is considered its own work, rather than being considered as a study / exercise.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "mozart-k331": {
+      "grade": 1,
+      "justification": "This is a piano sonata, which is considered its own work, rather than being considered as a study / exercise.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "liszt-annees-1": {
+      "grade": 1,
+      "justification": "This is a more substantial work, not really to be considered an exercise or study piece due to the programmatic/emotional nature of the piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-18"
+    },
+    "debussy-plus-que-lente": {
+      "grade": 1,
+      "justification": "This is a more solo work, not really to be considered an exercise or study piece due to the programmatic/emotional nature of the piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "bach-wtc1-prelude-c": {
+      "grade": 2,
+      "justification": "This can be seen as a study / exercise piece due to the technical nature of a prelude and fugue.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "debussy-estampes": {
+      "grade": 1,
+      "justification": "This is a more solo work, not really to be considered an exercise or study piece due to the programmatic/impressionist nature of the piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-15": {
+      "grade": 2,
+      "justification": "Preludes can sometimes be considered as more of an etude due to it being so short and testing one's virtuosity.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "bach-partita-2": {
+      "grade": 1,
+      "justification": "These are considered more as suites / standalone works rather than a set of exercise pieces.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "liszt-jeux-deaux-villa-deste": {
+      "grade": 1,
+      "justification": "This is a more substantial work, not really to be considered an exercise or study piece due to the programmatic/emotional nature of the piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-18"
+    },
+    "debussy-suite-bergamasque": {
+      "grade": 1,
+      "justification": "These are considered more as suites / standalone works rather than a set of exercise pieces.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
     }
   },
   "Q05": {
@@ -783,6 +1023,14 @@
       "evidence_used": "score, wikipedia",
       "first_judged_in": "judge-ui:multimodal",
       "date": "2026-12-17"
+    },
+    "debussy-suite-bergamasque": {
+      "grade": 2,
+      "justification": "This is by an early impressionist composer and falls within the early impressionism time period, but this is considered more as a precursor/transition work to this genre.",
+      "description_check": "",
+      "evidence_used": "wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
     }
   },
   "Q06": {
@@ -1073,6 +1321,54 @@
       "evidence_used": "score, wikipedia",
       "first_judged_in": "judge-ui:wikipedia",
       "date": "2026-12-17"
+    },
+    "brahms-op117": {
+      "grade": 2,
+      "justification": "This contains a movement that is both slow and in a minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "haydn-hob16-52": {
+      "grade": 1,
+      "justification": "All of the movements are in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-waltz-op64-2": {
+      "grade": 2,
+      "justification": "Contains mixed tempos but overall in a minor key.",
+      "description_check": "\"walking pace feel\"",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "scarlatti-k141": {
+      "grade": 1,
+      "justification": "Piece is in a fast tempo.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "satie-gymnopedie-1": {
+      "grade": 1,
+      "justification": "Piece is slow but in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-funeral-march": {
+      "grade": 3,
+      "justification": "This movement is slow (funeral march = super slow) and in a minor key (B flat minor). Even though this is part of a fuller work, this result is pertaining to only the movement itself.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
     }
   },
   "Q07": {
@@ -1171,6 +1467,22 @@
       "evidence_used": "score, wikipedia",
       "first_judged_in": "judge-ui:wikipedia",
       "date": "2026-12-15"
+    },
+    "chopin-mazurka-op17-4": {
+      "grade": 2,
+      "justification": "A Mazurka is a type of dance and it is in triple meter.",
+      "description_check": "",
+      "evidence_used": "score, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-funeral-march": {
+      "grade": 1,
+      "justification": "Not considered a dance and is not in triple meter.",
+      "description_check": "",
+      "evidence_used": "score, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
     }
   },
   "Q08": {
@@ -1285,6 +1597,14 @@
       "evidence_used": "imslp metadata",
       "first_judged_in": "judge-ui:metadata",
       "date": "2026-12-14"
+    },
+    "scriabin-sonata-5": {
+      "grade": 1,
+      "justification": "The composer is Scriabin - not Beethoven or Mozart.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
     }
   },
   "Q09": {
@@ -1495,6 +1815,62 @@
       "evidence_used": "score, wikipedia, listening",
       "first_judged_in": "judge-ui:multimodal",
       "date": "2026-12-18"
+    },
+    "rachmaninoff-op23": {
+      "grade": 1,
+      "justification": "No funereal association, although it does contain multiple shorter potentially sadder sounding pieces, there is nothing explicitly mentioned (either by association or by programmatic titles)",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "schumann-kinderszenen": {
+      "grade": 1,
+      "justification": "This is a programmatic work (titles describe atmosphere) and there is nothing amongst these short pieces to suggest a funeral or processional march or vibe.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "joplin-maple-leaf": {
+      "grade": 1,
+      "justification": "This is a short but joyful work (ragtime music is rarely associated with grief / mourning), although it does have a marchlike tempo.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beach-op15": {
+      "grade": 1,
+      "justification": "This has programmatic titles, none of suggest a mournful atmosphere.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-waltz-op64-2": {
+      "grade": 1,
+      "justification": "This is a waltz/dance style piece, with no association with a grief/mournful tone or a processional like structure.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "debussy-estampes": {
+      "grade": 1,
+      "justification": "Each title has an associated mood/atmosphere, none of which are associated with funerals/mournful music (more impressionist, which is more freeflowing, and associated with water).",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "liszt-annees-1": {
+      "grade": 1,
+      "justification": "This is also a programmatic work, none of the titles which suggest a funeral-vibe. This piece focuses more on exploration/homesickness/adventure.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
     }
   },
   "Q10": {
@@ -1688,6 +2064,658 @@
       "description_check": "",
       "evidence_used": "imslp metadata",
       "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "haydn-hob16-52": {
+      "grade": 1,
+      "justification": "This is a sonata, which is a multi movement work in a more abstract form.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "beethoven-op31-2": {
+      "grade": 1,
+      "justification": "This is a sonata, which is a multi movement work in a more abstract form.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "beethoven-op53": {
+      "grade": 1,
+      "justification": "This is a sonata, which is a multi movement work in a more abstract form.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-20": {
+      "grade": 2,
+      "justification": "Doesn't have a descriptive title but does have a nickname, which classifies it as a short mood focused piece.",
+      "description_check": "",
+      "evidence_used": "wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "debussy-childrens-corner": {
+      "grade": 3,
+      "justification": "This is considered a series of character pieces - it contains a descriptive title for not only the overall work but the shorter individual pieces this consists of.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "bartok-romanian-dances": {
+      "grade": 3,
+      "justification": "This is considered a series of character pieces - it contains a descriptive title for not only the overall work but the shorter individual pieces this consists of.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "hensel-das-jahr": {
+      "grade": 3,
+      "justification": "This is considered a series of character pieces (themed after the year) - it contains a descriptive title for not only the overall work but the shorter individual pieces this consists of.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "liszt-hungarian-rhapsody-2": {
+      "grade": 1,
+      "justification": "This is a longer, more abstract and intense work.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beethoven-fur-elise": {
+      "grade": 1,
+      "justification": "This is a more abstract work (as the title doesn't give way to a particular idea/mood/image).",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "dvorak-humoresques": {
+      "grade": 2,
+      "justification": "This a multi movement work with short pieces, each with its own character (as opposed to following a particular structure), although there is no descriptive program associated with it.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "smetana-czech-dances": {
+      "grade": 2,
+      "justification": "This a multi movement work with short pieces, each with its own character (as opposed to following a particular structure), although there is no descriptive program associated with it (besides it being associated with dances)",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-waltz-op64-2": {
+      "grade": 1,
+      "justification": "This is an abstract waltz with no associated mood/idea.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia, prior knowledge",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "bach-french-suite-5": {
+      "grade": 1,
+      "justification": "This is a seris of small pieces, but each movement is more of an abstract dance form rather than particular character / emotion.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    }
+  },
+  "Q12": {
+    "scarlatti-k141": {
+      "grade": 1,
+      "justification": "Sonata is in a D minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "schubert-d780": {
+      "grade": 2,
+      "justification": "Contains at least one movement that is fast and in a major key (Allegretto, A flat major)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "schubert-d899": {
+      "grade": 2,
+      "justification": "Contains at least one movement that is fast and in a major key (Allegretto, A flat major)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "chopin-polonaise-op53": {
+      "grade": 3,
+      "justification": "Maestoso can be considered on the faster side and the piece is in A flat major.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "boulanger-trois-morceaux": {
+      "grade": 2,
+      "justification": "Contains at least one movement that is fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "mendelssohn-op19b": {
+      "grade": 2,
+      "justification": "Contains at least one movement that is fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "brahms-op118-2": {
+      "grade": 1,
+      "justification": "This is in A major, but Andante is considered a slower tempo.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op3": {
+      "grade": 1,
+      "justification": "This does not contain any movement/piece that is both fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "debussy-childrens-corner": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key - Moderement anime (moderately animated) in C major.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "grieg-ballade-op24": {
+      "grade": 1,
+      "justification": "This piece is in a minor key (G minor)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key (Quasi allegretto - moderately fast in G major)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op27-2": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key (allegretto in d flat major)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "czerny-op299": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key (multiple movements satisfy this criteria since a lot of it is Allegro/Presto in Major keys).",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "alkan-op39": {
+      "grade": 1,
+      "justification": "Title clearly states that this is all in minor keys.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op53": {
+      "grade": 2,
+      "justification": "First and last movement are in C major and are considered faster tempos (allegro and allegretto/prestissimo)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "schubert-wanderer": {
+      "grade": 2,
+      "justification": "Fantasie is in C major and contains 3 movements that are in fast tempos (fast with fury, very fast, etc)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "schumann-carnaval": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key (contains multiple smaller pieces with fast speeds and major key)",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "chaminade-op35": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op31-2": {
+      "grade": 1,
+      "justification": "None of the movements contain a movement that is both fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "grieg-slatter-op72": {
+      "grade": 2,
+      "justification": "Multiple movement piece that contains at least one movement that is fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "bartok-for-children": {
+      "grade": 2,
+      "justification": "Multimovement work that contains at least one movement that has a faster tempo marking and is in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "albeniz-suite-espanola": {
+      "grade": 2,
+      "justification": "Multi movement work that contains at least one movement that is fast and in a major key",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "smetana-czech-dances": {
+      "grade": 2,
+      "justification": "Multi movement work that contains a movement that is both fast and in a major key (Allegro, F major)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "ravel-miroirs": {
+      "grade": 1,
+      "justification": "None of the movements contained are both fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "schumann-kinderszenen": {
+      "grade": 1,
+      "justification": "Difficult to tell because tempos are not explicitly defined in the work but there are major keys within it.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, wikipedia",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "chopin-nocturne-op9-2": {
+      "grade": 1,
+      "justification": "In a major key but it is andante (slow)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op2-1": {
+      "grade": 1,
+      "justification": "Does not contain a movement that is both in a major key and fast.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "bach-wtc1-prelude-c": {
+      "grade": 1,
+      "justification": "Tempo not specified but it is in a major key. Prelude and Fugues tend to be a more moderate  tempo.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "gottschalk-banjo": {
+      "grade": 1,
+      "justification": "In a major key but moderate tempo.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "joplin-entertainer": {
+      "grade": 1,
+      "justification": "Tempo says \"not fast\"",
+      "description_check": "",
+      "evidence_used": "score",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-prelude-op28-15": {
+      "grade": 1,
+      "justification": "Tempo not really specified as fast (just means sustained) but it is in a major key.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "haydn-hob16-52": {
+      "grade": 2,
+      "justification": "Contains movements that are fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "dvorak-humoresques": {
+      "grade": 2,
+      "justification": "Contains a movement that is a little fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op13": {
+      "grade": 1,
+      "justification": "Does not contain a movement that is both fast and in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-etude-op10-1": {
+      "grade": 3,
+      "justification": "Considered fast (Allegro) and is in C major.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "mozart-k545": {
+      "grade": 2,
+      "justification": "Contains a movement that is both fast and in C major.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "scriabin-op8": {
+      "grade": 2,
+      "justification": "Contains etudes that are in a major key and fast.",
+      "description_check": "",
+      "evidence_used": "score, imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op23": {
+      "grade": 2,
+      "justification": "Contains a prelude that is both in a major key (A flat major) and is fast (Allegro vivace)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "schumann-kreisleriana": {
+      "grade": 2,
+      "justification": "No. 7 is in a major key and very fast.",
+      "description_check": "",
+      "evidence_used": "score, wikipedia",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    }
+  },
+  "Q11": {
+    "mozart-k397": {
+      "grade": 3,
+      "justification": "Classical piece (by Mozart) and categorized as being in D minor",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "mozart-k545": {
+      "grade": 1,
+      "justification": "Although it is a classical era sonata, it is categorized as being in C major",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "debussy-cathedrale-engloutie": {
+      "grade": 1,
+      "justification": "This is categorized as being Romantic.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beethoven-op13": {
+      "grade": 3,
+      "justification": "This is an early Beethoven (so classical) work and it is categorized as being in C minor thorughout.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op27-2": {
+      "grade": 3,
+      "justification": "This is an early/mid stage Beethoven piano sonata (Classical) and is categorized as being in C sharp minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "bartok-for-children": {
+      "grade": 1,
+      "justification": "This is a Contemporary work (not Classical era)",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "haydn-hob16-52": {
+      "grade": 1,
+      "justification": "This is a Classical era sonata but it is categorized as being in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "liszt-hungarian-rhapsody-2": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-mazurka-op17-4": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "chopin-sonata-2": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "liszt-jeux-deaux-villa-deste": {
+      "grade": 1,
+      "justification": "This actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "chopin-ballade-1": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "grieg-op65": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:combined",
+      "date": "2026-12-18"
+    },
+    "joplin-entertainer": {
+      "grade": 1,
+      "justification": "This is a contemporary work.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "grieg-ballade-op24": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-waltz-op64-2": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chaminade-op35": {
+      "grade": 1,
+      "justification": "This may contain a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "grieg-slatter-op72": {
+      "grade": 1,
+      "justification": "This may contain a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "alkan-op39": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "rachmaninoff-op23": {
+      "grade": 1,
+      "justification": "This contains a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "chopin-funeral-march": {
+      "grade": 1,
+      "justification": "This is a minor key composition but it is actually from the Romantic era.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beethoven-fur-elise": {
+      "grade": 3,
+      "justification": "This is a Classical era composition and written in a minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op111": {
+      "grade": 2,
+      "justification": "This is a at the edge of the Classical era (late Beethoven) and written in a minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata, prior knowledge",
+      "first_judged_in": "judge-ui:wikipedia",
+      "date": "2026-12-18"
+    },
+    "beethoven-op53": {
+      "grade": 1,
+      "justification": "This work is all in a major key despite it being a Classical era sonata.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-op2-1": {
+      "grade": 3,
+      "justification": "This is an early Beethoven (therefore Classical) piano sonata written primarily in a minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "brahms-op117": {
+      "grade": 1,
+      "justification": "This contains minor key works but this is considered more Romantic era music.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:multimodal",
+      "date": "2026-12-18"
+    },
+    "beethoven-op31-2": {
+      "grade": 3,
+      "justification": "This is a mid-early stage Beethoven sonata in a primarily minor key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "beethoven-bagatelles-op126": {
+      "grade": 2,
+      "justification": "This is considered late Beethoven (on the edge of the Classical era) and contains 2 minor key movements.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
+      "date": "2026-12-18"
+    },
+    "mozart-k331": {
+      "grade": 1,
+      "justification": "This is a Classical era work but categorized as being in a major key.",
+      "description_check": "",
+      "evidence_used": "imslp metadata",
+      "first_judged_in": "judge-ui:metadata",
       "date": "2026-12-18"
     }
   }

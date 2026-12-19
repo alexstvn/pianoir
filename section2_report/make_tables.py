@@ -94,8 +94,10 @@ def results_tables(summary: dict) -> str:
             r"\caption{nDCG@10 by query type (number of queries in brackets).}",
             r"\label{tab:category}",
             r"\begin{tabular}{l%s}\toprule" % ("r" * len(cats))]
-    counts = Counter(q["category"] for q in json.loads((ROOT / "data/queries/queries.json")
-                                                        .read_text())["queries"])
+    cat_of = {q["id"]: q["category"] for q in json.loads((ROOT / "data/queries/queries.json")
+                                                         .read_text())["queries"]}
+    judged = {q for r in order for q in runs[r].get("per_query", {})}  # queries that have judgments
+    counts = Counter(cat_of[q] for q in judged if q in cat_of)
     out.append("Run & " + " & ".join("%s (%d)" % (tex(c), counts.get(c, 0)) for c in cats) + r"\\\midrule")
     for r in order:
         bc = runs[r].get("by_category", {})

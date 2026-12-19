@@ -157,7 +157,7 @@ function setGrade(g) {
   document.querySelectorAll("#r-detail .gbtn").forEach((b) => { const on = +b.dataset.g === g; b.className = "gbtn" + (on ? " on " + gc(g) : ""); });
 }
 async function saveRel(advance) {
-  if (advance && !UI.grade) { flash("Pick a grade first (1–5)", true); return; }
+  if (advance && !UI.grade) { flash("Pick a grade first (1–3)", true); return; }
   const ev = [...document.querySelectorAll("#r-detail .evid input:checked")].map((i) => i.value).join(", ");
   try {
     const r = await post("/api/judge", { query_id: UI.rq, work_id: UI.rw, grade: UI.grade, stage: $("r-stage").value,

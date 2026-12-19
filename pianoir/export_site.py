@@ -1,8 +1,6 @@
 """Export everything the static site needs into docs/data/.
 
-The site (GitHub Pages, folder /docs) never calls Python: it reads these JSON
-files, so the TA/professor can browse results with no setup, and the
-"Explore" tab re-implements BM25F in JS over the same fields.
+The site (GitHub Pages, folder /docs) never calls Python. This is just to make the project easier to view/compute things without downloading too much stuff.
 """
 from __future__ import annotations
 

@@ -4,19 +4,19 @@
       "mm_ollama_blind": {
         "accuracy": "3",
         "specificity": "5",
-        "hallucination": "no",
+        "hallucination": "yes",
         "notes": "The meter is actually 3/8 and is a standalone piece (not a movement)"
       },
       "mm_ollama": {
         "accuracy": "4",
         "specificity": "5",
-        "hallucination": "no",
+        "hallucination": "yes",
         "notes": "The meter is actually 3/8"
       }
     },
     "preferred": "mm_ollama",
     "notes": "",
-    "date": "2026-12-14"
+    "date": "2026-12-18"
   },
   "beethoven-op27-2": {
     "reviews": {
@@ -36,5 +36,1867 @@
     "preferred": "mm_ollama_blind",
     "notes": "The pieces are in cut time and contain multiple movements with differing speeds (e.g. allegretto)",
     "date": "2026-12-17"
+  },
+  "beethoven-op111": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "5",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "It is correct that it is a late Beethoven sonata"
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Selected pages span more than just the first movement."
+      }
+    },
+    "preferred": "tie",
+    "notes": "The generated descriptions are similar to one another and use similar wording.",
+    "date": "2026-12-18"
+  },
+  "beethoven-op13": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "\"mastery of counterpoint and his ability to convey intense emotional expression\" seems to be a phrased that gets reused."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "yes",
+        "notes": "I like the description of \"struggle, perhaps a battle or a desperate plea\", but the time signature is common time then cut time."
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "beethoven-op2-1": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": "Correct period + tempo markings and distinguishes between movements (adagio v allergo)"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "Incorrect time signature and \"It is a technically challenging work that requires a skilled pianist to fully realize its expressive potential\" seems to be a repeated phrase."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Mood & Imagery section written similar to one another.",
+    "date": "2026-12-18"
+  },
+  "beethoven-op31-2": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Period matches metadata; provides more specification with where character changes happen in which tempo."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "This is Sonata is considered to be part of Beethoven's middle period (early Romantic, late Classical) so this categorization could go either way.",
+    "date": "2026-12-18"
+  },
+  "beethoven-op53": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "\"intended to showcase the performer's virtuosity and emotional depth\" is a repeated phrase"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correctly identifies major key."
+      }
+    },
+    "preferred": "tie",
+    "notes": "Summary description and mood seems similar to one another.",
+    "date": "2026-12-18"
+  },
+  "albeniz-suite-espanola": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": "\"Spanish folk music with Romantic sensibilities\" and \"evocative of flamenco music\" are more specific and helpful details."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "",
+        "notes": "Seems to have a more accurate description of the key."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "albeniz-triana": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Tempo and genre are incorrectly identified and misidentifies the time signature as 4/4 (not 3/4)"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "",
+        "notes": "Correct identifies signature and attempts to specify key but fails. Better describes exoticism of Spanish culture in music."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "alkan-op39": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect period, key, and summary."
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Accurate genre and harmony description"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Both meters are incorrect and texture description is similarly worded.",
+    "date": "2026-12-18"
+  },
+  "bach-french-suite-5": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Better detailed about genre and mood. Correct about key signature."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Accurately able to identify \"Polyphonic texture\" (common for Bach works)",
+    "date": "2026-12-18"
+  },
+  "bach-partita-2": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrectly identifies key as C major"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Seems to align more with Baroque mood descriptions (religious influence + emotional restraint)"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "bach-wtc1-prelude-c": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "More accurately defines key signature"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Better identifies genre"
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Incorrectly identifies tempo markings (likely because tempo not defined). Both accurately portray the technical nature of a prelude and fugue.",
+    "date": "2026-12-18"
+  },
+  "balakirev-islamey": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "",
+        "notes": "Pinpoints more precisely the Russian exoticism influence"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Time signature is in 12/16"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Harmony and mood descriptions share similar wordings.",
+    "date": "2026-12-18"
+  },
+  "bartok-allegro-barbaro": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Correctly identifies period and more detailed genre description"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Hallucination of major key (no set key but centered around minor key) + incorrect period"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Hallucination of time signature (says 4/4 but should be 2/4)",
+    "date": "2026-12-18"
+  },
+  "bartok-for-children": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "5",
+        "hallucination": "yes",
+        "notes": "Period is incorrect (should be Early 20th cent) but better describes mood range."
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More accurate with descriptions of genre, period."
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Time signatures are mostly in 2/4 (not 4/4 as described)",
+    "date": "2026-12-18"
+  },
+  "bartok-romanian-dances": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "5",
+        "hallucination": "yes",
+        "notes": "More detailed texture and mood and imagery."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect time period (folk music and Baroque identification do not go hand in hand)"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Hallucination of 3/4 time signature (should be 2/4)",
+    "date": "2026-12-18"
+  },
+  "beach-op15": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More hallucination of key signatures."
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Hallucination of 3/4 time signature (should be 2/4 and 6/8 based on 4 page sample). Generated descriptions are similar to one another.",
+    "date": "2026-12-18"
+  },
+  "beethoven-bagatelles-op126": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "",
+        "notes": "Broad range of description"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "",
+        "notes": "Hallucination of key signature"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Hallucination of time signature (not 4/4, it's 3/4)",
+    "date": "2026-12-18"
+  },
+  "boulanger-trois-morceaux": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Incorrect time signature (should be 3/4)"
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Incorrect time period (should be early 20th century)",
+    "date": "2026-12-18"
+  },
+  "brahms-op117": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More correct about a triple meter intuition"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Hallucination of time signature (should be 6/8)",
+    "date": "2026-12-18"
+  },
+  "brahms-op118-2": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Correct key signature and key but \"Romantic Style\" is vague."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Rapid notes can be inaccurate due to slower tempo."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Time signature correct and mood described similarly.",
+    "date": "2026-12-18"
+  },
+  "chaminade-op35": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Correct about time period and genre."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Misidentifies it as Classical and identifies as a scherzo "
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Should say 3/8 instead of 4/4 for time signature.",
+    "date": "2026-12-18"
+  },
+  "chopin-ballade-1": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Summary traces structure of piece better (e.g. starting off slow and reflective)"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Summary is more generic (focuses more on Chopin / Romantic style as a whole rather than the piece itself)"
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Incorrectly identified key (should be G minor)",
+    "date": "2026-12-18"
+  },
+  "chopin-barcarolle": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "",
+        "notes": "Period / genre / key are incorrect."
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Better description of piece and more specific about imagery"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Hallucination of time signature as 3/4 instead of 12/8 and shares meter description.",
+    "date": "2026-12-18"
+  },
+  "chopin-berceuse": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Close to identical descriptions and incorrect with both meter and key signature.",
+    "date": "2026-12-18"
+  },
+  "chopin-etude-op10-1": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Correct identification of meter/key/period/genre and very similar descriptions generated to one another.",
+    "date": "2026-12-18"
+  },
+  "chopin-etude-op10-12": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Pinpoints the key and genre better; tempo markings garbled; fast runs are mostly in left hand error"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Genre is incorrect/vaguely identified"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "chopin-etude-op10-4": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect key and genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Identifies genre as Torrent but that is a nickname - not a piece type; Incorrect meter"
+      }
+    },
+    "preferred": "neither",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "chopin-etude-op25-11": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Meter is in cut time (different from 4/4) and piano genre is not a piano concerto (solo etude) with rather generic descriptions"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Better overall description of piece structure in the summary."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Tempo correctly identified.",
+    "date": "2026-12-18"
+  },
+  "chopin-funeral-march": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Identifies Lento (slowly) but labels tempo as moderate to fast; incorrectly reading previous movement"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Funeral procession imagery correctly identified"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Sampled pages include other movements which could skew these descriptions",
+    "date": "2026-12-18"
+  },
+  "chopin-mazurka-op17-4": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correct idenification of basic information."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Inrecorrect meter, genre, key; mislabeling \"band or suite\" due to Band III header."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "chopin-nocturne-c-sharp-minor": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Mislabels tr (a trill) as tenuto"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Correct tempo identification and basic information"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Correct key in both- mostly correct in identifying key information",
+    "date": "2026-12-18"
+  },
+  "chopin-nocturne-op9-2": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Incorrect key"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect time signature but correct period and genre and same level of summary description",
+    "date": "2026-12-18"
+  },
+  "chopin-polonaise-op53": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "Mood and imagery is more distinct and detailed; correct meter"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect meter"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Correctly identifies Romantic polonaise",
+    "date": "2026-12-18"
+  },
+  "chopin-prelude-op28-15": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Incorrectly identifies left hand as arpeggios when it's mostly repeated notes + more correctly defines genre"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "Genre is vague / not as specific"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Describes calm opening but not how left hand is repeated (important for raindrop imagery)",
+    "date": "2026-12-18"
+  },
+  "chopin-prelude-op28-16": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Meter is cut time (not 6/8); salon style is also vague for genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect identification of genre (should be prelude)"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect 6/8 identification - pulls incorrect info from other preludes",
+    "date": "2026-12-18"
+  },
+  "chopin-prelude-op28-20": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More specific about genre and overall structure of piece."
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Mixes up the adjacent preludes in its description due to overlap on pages.",
+    "date": "2026-12-18"
+  },
+  "chopin-prelude-op28-4": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Misidentifies as Classical and the genre"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Labels 4/4 instead of cut time and omits left hand chords",
+    "date": "2026-12-18"
+  },
+  "chopin-sonata-2": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "able to pick up the funeral march description."
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Misidentifies key (should be B flat minor)",
+    "date": "2026-12-18"
+  },
+  "chopin-waltz-op64-2": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect meter (should be 3/4) and key"
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Tempo incorrectly identified as slow to moderate",
+    "date": "2026-12-18"
+  },
+  "clara-schumann-op6": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect period and genre but correct tempo"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "More correct in period identification, but generally not a very specific description overall (e.g. \"capabilities of a skilled Romantic pianist\")"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "czerny-op299": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect period identification but correct in the sense that this book is meant more as an exercise than performance (genre)",
+    "date": "2026-12-18"
+  },
+  "debussy-cathedrale-engloutie": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Correctly describes and articulates submerged cathedral vibe"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Somewhat correct mood description but generally not as specific as it could be."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature and key",
+    "date": "2026-12-18"
+  },
+  "debussy-childrens-corner": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Incorrect genre (larger 6 movement work)"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "Treats as single piece and summary is generic \"demanding and expressive\""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Period defined differently but could go either way given the composer.",
+    "date": "2026-12-18"
+  },
+  "debussy-estampes": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Categorizes as impressionist and correct genre and more particular summary/mood description"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "Correctly matches period but misidentifies genre"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Period defined differently but could go either way given the composer.",
+    "date": "2026-12-18"
+  },
+  "debussy-isle-joyeuse": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Descriptions of summary/mood are as equally specific to one another, but misses joyful aspect of piece.",
+    "date": "2026-12-18"
+  },
+  "debussy-plus-que-lente": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Correct period + genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Correct period + genre"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Both miss waltz character in 3/4 even though \"valse\" is on the sheet music",
+    "date": "2026-12-18"
+  },
+  "debussy-reflets-dans-leau": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Period defined differently but could go either way given the composer and both mention water imagery",
+    "date": "2026-12-18"
+  },
+  "debussy-suite-bergamasque": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correct period and generally correct descriptions, albeit a bit vague"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correct period and generally correct descriptions, albeit a bit vague"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Descriptions are written very similarly to one naother.",
+    "date": "2026-12-18"
+  },
+  "dvorak-humoresques": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect time signature and correct genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect key identification"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Correct period and generally pretty similar summaries/descriptions",
+    "date": "2026-12-18"
+  },
+  "faure-barcarolle-1": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "General / vague descriptions of summary + overall piece "
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "More specific / defined genre which shapes the summary"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "franck-prelude-choral-fugue": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "More specific about mood being rooted in spirituality"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect period and genre but correctly identifies prelude, choral and fugue"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "gottschalk-banjo": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "More specific about patriotic nature (spirited march / battle tune)"
+      },
+      "mm_ollama": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama_blind",
+    "notes": "Omits banjo-like elements from description.",
+    "date": "2026-12-18"
+  },
+  "granados-goyescas": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "grieg-ballade-op24": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect key"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "grieg-op43": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "grieg-op65": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Incorrect period definition and vague genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "grieg-slatter-op72": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Incorrect period but correct genre."
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "haydn-hob16-52": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect about period and genre and should be E flat major"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "should be E flat major key"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "hensel-das-jahr": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": "More general description but more accurate to nature of character pieces"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More emotional explanation but misinterprets it as piece only for January"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Correctly identifies period and genre of character pieces",
+    "date": "2026-12-18"
+  },
+  "janacek-overgrown-path": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "joplin-entertainer": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "More specific imagery"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect period but generally pretty correct"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature but correct genre",
+    "date": "2026-12-18"
+  },
+  "joplin-maple-leaf": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect period/genre (summary also says ragtime but genre is march/scherzo)"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Correct genre, period, and summary"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect meter and key",
+    "date": "2026-12-18"
+  },
+  "liszt-annees-1": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correct in imagery of a journey."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Both are missing that this is a character piece series.",
+    "date": "2026-12-18"
+  },
+  "liszt-feux-follets": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect time signature and similar descriptions",
+    "date": "2026-12-18"
+  },
+  "liszt-hungarian-rhapsody-2": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Better pinpoints folk / Hungarian influence on Hungarian Rhapsody"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "",
+        "notes": "General vague description which can apply to most Romantic works."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect time signature",
+    "date": "2026-12-18"
+  },
+  "liszt-jeux-deaux-villa-deste": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "liszt-liebestraume": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect key and but both identify same genre",
+    "date": "2026-12-18"
+  },
+  "liszt-lugubre-gondola": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "liszt-sonata": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "mendelssohn-op19b": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "mozart-k331": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "No note of variations with rather vague description as a classical piano sonata.",
+    "date": "2026-12-18"
+  },
+  "mozart-k397": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": "Correct period and genre"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Very similar descriptions between each other.",
+    "date": "2026-12-18"
+  },
+  "mozart-k545": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Near identical descriptions",
+    "date": "2026-12-18"
+  },
+  "mussorgsky-pictures": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect time signature and genre identification (should be suite) and generally pretty similar descriptions",
+    "date": "2026-12-18"
+  },
+  "rachmaninoff-op23": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "More detailed / specific mood/imagery"
+      },
+      "mm_ollama": {
+        "accuracy": "2",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "rachmaninoff-op3": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "5",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Mentions editor"
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Near identical mood descriptions.",
+    "date": "2026-12-18"
+  },
+  "ravel-gaspard": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "ravel-jeux-deau": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": "Identifies as romantic when it should be impressionist"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "5",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Mood and imagery are both specific enough to describe water imagery",
+    "date": "2026-12-18"
+  },
+  "ravel-miroirs": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Both identify it as a slow tempo but it is meant to be rather nimble (metronome marking would cause this piece to be rather fast)",
+    "date": "2026-12-18"
+  },
+  "ravel-pavane": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "5",
+        "hallucination": "yes",
+        "notes": "Considered Contemporary (not necessarily impressionist)"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Considered Contemporary"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Correct in general mood of a pavane but doesn't necessarily describe what it would be akin to (slow processional dance)",
+    "date": "2026-12-18"
+  },
+  "ravel-sonatine": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "ravel-tombeau": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Romantic-era language does not align with impressionism that Ravel is associated with."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "ravel-valses-nobles": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Both are pretty solid in describing a ballroom atmosphere given that it is waltz-inspired.",
+    "date": "2026-12-18"
+  },
+  "satie-gnossiennes": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect period and genre"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "satie-gymnopedie-1": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "3",
+        "hallucination": "",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "scarlatti-k141": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": "Incorrect time signature and period/genre"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "",
+        "notes": "Pretty general description"
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "schubert-d780": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "2",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "Identical descriptions and period/genre identification",
+    "date": "2026-12-18"
+  },
+  "schubert-d783": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Counts 8 pieces but should be 18"
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Counts 12 pieces but should be 18"
+      }
+    },
+    "preferred": "tie",
+    "notes": "Incorrect number of piece count",
+    "date": "2026-12-18"
+  },
+  "schubert-d899": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "schubert-wanderer": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Incorrect period identification and style description"
+      },
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "schumann-carnaval": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "no",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "schumann-kinderszenen": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "",
+        "notes": "More specific about mood and imagery and correct in period/genre"
+      },
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "tie",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "schumann-kreisleriana": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "2",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Both correctly describe agitated state / beginning",
+    "date": "2026-12-18"
+  },
+  "schumann-traumerei": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Incorrect key identification but both mood/imagery is pretty accurate to depiction of music",
+    "date": "2026-12-18"
+  },
+  "scriabin-op8": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Incorrect period"
+      },
+      "mm_ollama": {
+        "accuracy": "5",
+        "specificity": "3",
+        "hallucination": "no",
+        "notes": "Correct period and genre and summary."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "Texture and technical descriptions are near identical",
+    "date": "2026-12-18"
+  },
+  "scriabin-sonata-5": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "smetana-czech-dances": {
+    "reviews": {
+      "mm_ollama": {
+        "accuracy": "3",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": ""
+      },
+      "mm_ollama_blind": {
+        "accuracy": "2",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": ""
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
+  },
+  "tchaikovsky-seasons": {
+    "reviews": {
+      "mm_ollama_blind": {
+        "accuracy": "3",
+        "specificity": "3",
+        "hallucination": "yes",
+        "notes": "Correct in genre but rather vague summary. More specific mood though."
+      },
+      "mm_ollama": {
+        "accuracy": "4",
+        "specificity": "4",
+        "hallucination": "yes",
+        "notes": "Mood and imagery aligns with first movement of the piece but doesn't seem to describe other pieces."
+      }
+    },
+    "preferred": "mm_ollama",
+    "notes": "",
+    "date": "2026-12-18"
   }
 }

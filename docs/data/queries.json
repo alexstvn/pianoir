@@ -1,5 +1,5 @@
 {
-  "_readme": "The 10 queries and narratives from the submitted sample (SampleQueriesAndAnnotations.pdf), copied verbatim. 'query' is the text the systems search for; 'narrative' says what counts as relevant. Grades are 1-3. The submitted annotations are in data/judgments/submitted_annotations.csv.",
+  "_readme": "Q01-Q10 are the queries and narratives from the submitted sample (SampleQueriesAndAnnotations.pdf), copied verbatim. Q11-Q12 were added afterwards (status 'added'). 'query' is the text the systems search for; 'narrative' says what counts as relevant. Grades are 1-3. The submitted annotations are in data/judgments/submitted_annotations.csv.",
   "grade_scale": {
     "3": "very relevant",
     "2": "somewhat relevant",
@@ -76,6 +76,20 @@
       "category": "abstract/objective",
       "status": "submitted",
       "narrative": "A pianist wants character pieces: these are short, single-movement works built around a particular mood, image, or idea, usually with a descriptive title, common in the Romantic period. A piece is very relevant if it is short (only a few pages at most) and has an evocative title or clear program. It is somewhat relevant if it is a short, mood-focused piece without a descriptive title, or a larger single-movement work with a narrative character. It is not relevant if it is a multi-movement work in abstract form."
+    },
+    {
+      "id": "Q11",
+      "query": "Classical-era pieces in a minor key",
+      "category": "objective",
+      "status": "added",
+      "narrative": "A pianist wants pieces from the Classical era (roughly 1750 to 1820: composers such as Haydn, Mozart, Clementi and early or middle-period Beethoven) whose main key is minor. Both facts can be checked in the IMSLP metadata or the first page of the score. A piece is very relevant if it is from the Classical era and its main key is minor. It is somewhat relevant if it is from the Classical era but only one movement is in a minor key, or if it is a minor-key piece at the edge of the era (late Beethoven, early Schubert). It is not relevant if it is from another era, or if it is in a major key throughout."
+    },
+    {
+      "id": "Q12",
+      "query": "Fast pieces in a major key",
+      "category": "objective",
+      "status": "added",
+      "narrative": "A pianist wants fast pieces in a major key (the opposite of Q06). A piece is very relevant if its key is major and its main tempo marking is fast (Allegro, Vivace, Presto, Allegro molto) for the piece as a whole. It is somewhat relevant if only one movement or section is fast and in a major key, or if the piece mixes keys or tempos. It is not relevant if it is slow, or in a minor key."
     }
   ]
 }

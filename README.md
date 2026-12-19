@@ -1,249 +1,302 @@
 # PianoIR: finding solo piano works by musical style
 
-CS 6200 final project. Retrieve solo piano works from [IMSLP](https://imslp.org) for natural-language
-style queries ("water imagery", "folk-inspired, virtuosic pieces", "funeral-sounding, short works"),
-and measure how much each layer of **document processing** helps compared with raw IMSLP metadata.
-Evidence is added in stages, and each stage reuses the same queries and judgments:
+CS 6200 (Information Retrieval) final project.
 
-| Stage | Evidence added | Runs (see `pianoir/config.py`) |
+Pianists often look for *a kind* of piece ("something stormy", "a slow piece in a minor key", "waltzes")
+rather than a specific title, but IMSLP, the largest free score library, can only be searched by title,
+composer and catalogue number. PianoIR retrieves solo piano works from [IMSLP](https://imslp.org) for
+short natural-language style queries, and measures how much each layer of **document processing** helps:
+
+| Stage | Evidence added | Runs |
 |---|---|---|
-| **metadata** | IMSLP metadata (raw vs. normalized + tempo/genre glosses), IMSLP site search baseline | `bm25_meta`, `bm25_meta_norm`, `imslp_search` |
-| **wikipedia** | Wikipedia article for the work (+ composer lead): *external* evidence | `bm25_wiki_only`, `bm25_meta_wiki` |
-| **multimodal** | A local vision model (gemma3 via Ollama, free) describes the score pages, with and without the title: *internal* evidence | `bm25_mm_ollama`, `bm25_mm_ollama_blind` |
-| **combined** | All fields in one run | `bm25_all` |
+| **metadata** | IMSLP metadata, raw vs. normalized (keys, eras, multilingual tempo/genre glosses); IMSLP's own site search as a baseline | `bm25_meta`, `bm25_meta_norm`, `imslp_search` |
+| **wikipedia** | The work's Wikipedia article (+ the composer's): *external* evidence | `bm25_wiki_only`, `bm25_meta_wiki` |
+| **multimodal** | A free local vision model (Gemma 3 via Ollama) describes sampled score pages, with and without being told the title: *internal* evidence | `bm25_mm_ollama`, `bm25_mm_ollama_blind` |
+| **combined** | All of the above in one ranking | `bm25_all` |
 
-The retrieval model is **BM25F written from scratch** (`pianoir/bm25.py`), and the website runs the same
-algorithm in JavaScript (`docs/assets/js/bm25.js`). A test checks that both produce identical rankings.
+Every run uses **BM25F, written from scratch** (`pianoir/bm25.py`). The website runs the same algorithm in
+JavaScript, and a test checks that both give identical rankings.
+
+**Headline results** (Q01–Q10, 209 graded judgments, nDCG@10): raw metadata 0.418 → normalized
+metadata 0.655 → + Wikipedia 0.698 → all evidence **0.726**. IMSLP's own search finds none of the
+collection's works for any query. Full tables: [`data/eval/summary.md`](data/eval/summary.md).
+
+This README has two parts:
+
+1. **[Viewing the project](#part-1-viewing-the-project-no-installation)**: the website, where every
+   deliverable is, and what each file and folder contains. Nothing to install.
+2. **[Rebuilding it locally](#part-2-rebuilding-it-locally)**: how to run the code, and the steps used
+   to build the collection, runs and judgments from scratch.
 
 ---
 
-## Quick start
+# Part 1: Viewing the project (no installation)
 
-```bash
-pip3 install -r requirements.txt        # python3 3.9+
-python3 -m pianoir status               # what data exists, which stages are runnable
-python3 -m pianoir search --query "water imagery"
-python3 -m pytest -q tests
+## 1.1 The website
+
+**<https://alexstvn.github.io/pianoir/>** (served by GitHub Pages from the `docs/` folder)
+
+| Page | What it shows |
+|---|---|
+| **Home** | The evidence stages, and a sample-query demo: pick one of the 12 queries and a run to see its ranked result cards, with grades. |
+| **Explore** | A live search box running BM25F in the browser over the collection. Fields (metadata, Wikipedia, score descriptions) can be switched on and off and reweighted; each card has a "why this rank?" breakdown by term and field. |
+| **Reports** | The queries and their narratives, every judged result with its grade and justification, and the metrics by run and by query type. |
+| **Add a score** | A demo of the score-selection rule: searches IMSLP from the browser and picks the best PDF for a work. It doesn't change the collection. |
+
+Each result card links to the work's IMSLP page, the chosen score PDF and its Wikipedia article.
+
+## 1.2 Where to find each deliverable
+
+| Deliverable | File(s) |
+|---|---|
+| Queries and narratives (12) | [`data/queries/queries.json`](data/queries/queries.json) |
+| **All relevance judgments** (209: grade 1–3, justification, evidence used, quoted evidence) | [`data/qrels/qrels.json`](data/qrels/qrels.json); TREC format: [`data/qrels/qrels.trec`](data/qrels/qrels.trec) |
+| The 51 judgments from the submitted sample, as submitted | [`data/judgments/submitted_annotations.csv`](data/judgments/submitted_annotations.csv) |
+| The collection (100 documents with all metadata) | [`data/corpus/works.jsonl`](data/corpus/works.jsonl) |
+| **The score PDFs** (one per document or set) | [`data/pdfs/`](data/pdfs/): sources and licenses in [`data/pdfs/README.md`](data/pdfs/README.md) |
+| Wikipedia text attached to each document | [`data/enrich/wikipedia.jsonl`](data/enrich/wikipedia.jsonl) |
+| The model's score descriptions (title given / blind) | [`data/enrich/mm_ollama.jsonl`](data/enrich/mm_ollama.jsonl), [`data/enrich/mm_ollama_blind.jsonl`](data/enrich/mm_ollama_blind.jsonl) |
+| Manual ratings of those descriptions | [`data/judgments/mm_review.csv`](data/judgments/mm_review.csv) |
+| Ranked results of every run | [`data/runs/`](data/runs/) (`<run>.json` with scores, `<run>.trec` in TREC format) |
+| **Metrics** (overall, per query type, per query) | [`data/eval/summary.md`](data/eval/summary.md) (readable), [`data/eval/summary.json`](data/eval/summary.json) |
+| Report tables (LaTeX, generated from the files above) | [`section2_report/`](section2_report/) |
+
+## 1.3 Repository layout
+
 ```
-
-Everything is plain files (CSV / JSON / JSONL) in `data/`.
-
-## Repository layout
-
-```
-pianoir/            python3 package  (python3 -m pianoir <command>)
-  config.py         paths, runs, BM25 parameters
-  imslp.py          IMSLP API client, wikitext/HTML parsers, score-selection rule
-  gather.py         seed CSV -> data/corpus/works.jsonl
-  lexicon.py        multilingual tempo dictionary, expression & genre glosses
-  text.py, bm25.py  tokenizer + BM25F
-  fields.py         builds per-work fields (meta_raw, meta_norm, wiki, mm_*)
-  search.py         runs queries -> data/runs/<run>.json + .trec
-  baseline.py       IMSLP site-search baseline
-  judging.py        pooling, terminal judging tool, qrels import
-  evaluate.py       P@k, nDCG@k, AP, RR, judged@k per run and query category
-  judge_server.py   local judging app (judge-ui); page in judge_static/
-  wikipedia.py      Wikipedia enrichment
-  pdfs.py           opt-in PDF download, thumbnails
-  multimodal.py     local Ollama score descriptions (no API key) + comparison sheet
-  export_site.py    writes docs/data/*.json; merges records from the Add tab
+README.md
+requirements.txt            Python dependencies
+pianoir/                    the Python package (run as: python3 -m pianoir <command>)
+  __main__.py               command line: every command used in Part 2
+  config.py                 paths, the runs and their BM25F field weights, k1/b, relevance scale
+  imslp.py                  IMSLP API client, wikitext cleaning, score-selection rule
+  gather.py                 seed list -> data/corpus/works.jsonl (incl. single pieces of sets)
+  lexicon.py                multilingual tempo dictionary, expression and genre glosses
+  text.py, bm25.py          tokenizer and BM25F
+  fields.py                 builds each document's searchable fields
+  search.py                 runs the queries -> data/runs/
+  baseline.py               IMSLP site-search baseline
+  wikipedia.py              Wikipedia enrichment
+  pdfs.py                   PDF import, page detection, thumbnails
+  multimodal.py             score-page descriptions with a local Ollama model
+  judging.py                pooling, judgment import, terminal judging tool
+  judge_server.py           local judging web app (judge-ui); its page is in judge_static/
+  evaluate.py               P@k, nDCG@k, AP, RR, judged@k
+  export_site.py            writes the website's data (docs/data/)
 data/
-  seed/works_seed.csv        the collection: 79 works + 21 single pieces of sets = 100 documents
-  queries/queries.json       the 10 submitted queries + narratives (1-3 scale)
-  judgments/submitted_annotations.csv   the 51 submitted grades, justifications, description checks
-  corpus/works.jsonl         the 100 searchable documents (generated)
-  corpus/parents.jsonl       sets whose pieces are documents (fetched, not searched)
-  enrich/*.jsonl             wikipedia / mm_* evidence (generated)
-  runs/                      ranked results per run (generated)
-  judgments/pool_*.csv       pools to judge                   <- YOU GRADE (or use judge-ui)
-  judgments/mm_review.*      your ratings of the model descriptions (judge-ui)
-  qrels/qrels.json           merged judgments (generated from pools)
-  eval/summary.{json,md}     metrics (generated; summary.md pastes into the report)
-  pdfs/                      the score PDFs used by the collection (committed) + manifest.csv
-docs/               GitHub Pages site (static HTML/CSS/JS)
-tests/
+  seed/
+    works_seed.csv          the collection definition: one row per document (see 2.4)
+    wikipedia_overrides.csv hand-checked Wikipedia article for a document (NONE = no article)
+    score_overrides.csv     hand-picked IMSLP file for a work, overriding the selection rule
+  queries/queries.json      queries, query types, narratives
+  corpus/works.jsonl        the 100 searchable documents (generated by gather)
+  corpus/parents.jsonl      the 14 sets whose single pieces are documents (not searched themselves)
+  enrich/                   Wikipedia text and score descriptions (generated)
+  runs/                     ranked results per run (generated)
+  judgments/                submitted sample, judging pools, description ratings
+  qrels/                    all judgments (qrels.json, qrels.trec)
+  eval/                     metrics (generated)
+  pdfs/                     score PDFs + manifest.csv (IMSLP link and file number for each)
+docs/                       the GitHub Pages website (static HTML/CSS/JS + docs/data/*.json)
+section2_report/            generates the report's results and judgment tables
+tests/                      pytest tests
 ```
 
-## Collection, queries and the submitted sample
+## 1.4 Queries, documents and judgments
 
-The 10 queries, narratives and 51 graded annotations from the submitted sample
-(`SampleQueriesAndAnnotations.pdf`) are the evaluation set. The queries are in
-`data/queries/queries.json` and the annotations in `data/judgments/submitted_annotations.csv`, already
-imported into `data/qrels/`. Every annotated piece is in the collection. Each row of `works_seed.csv` has
-a `role`:
+* **Queries.** 12 short style queries, labeled by type from *objective* (checkable in the score or
+  metadata: "Waltzes", "Slow pieces in minor key") to *abstract* (mood or imagery: "Water imagery",
+  "Stormy, intense pieces"). Each has a narrative stating what counts as very, somewhat or not relevant.
+* **Documents.** 100 documents by 37 composers: 79 whole works (one IMSLP work page each) and 21 single
+  pieces from 14 sets (e.g. the "Raindrop" Prelude from Chopin's *Preludes, Op. 28*), where the judged
+  piece is what a user would actually want.
+* **Judgments.** Grades are 3 = very relevant, 2 = somewhat relevant, 1 = not relevant, judged against
+  the narrative. Each `qrels.json` entry looks like this:
 
-* `work`: one IMSLP page = one document (79).
-* `excerpt`: one piece of a set, e.g. `chopin-prelude-op28-15` from *Preludes, Op.28* (21). `part_match`
-  picks its line from the set's movement list, and `pdf_pages` says where it is in the set's PDF.
-* `parent`: the set itself, fetched for its metadata and PDF but not searched (14).
+  ```json
+  "Q01": {
+    "ravel-jeux-deau": {
+      "grade": 3,
+      "justification": "Title and music depict fountain/water play",
+      "description_check": "“shimmering, and cascading piano figurations, which are meant to evoke the sound of flowing water”",
+      "evidence_used": "wikipedia, imslp metadata",
+      "first_judged_in": "submitted_annotations"
+    }
+  }
+  ```
 
-`pdf_pages` (e.g. `3-24`, 1-based PDF pages) marks where the music is. It is required for pieces of a
-set, and optional but recommended for whole works so covers, prefaces and editor notes are skipped.
-Set it by clicking pages in judge-ui's **Pages** tab, which writes it to the seed CSV.
+  `first_judged_in` records where the pair came from: the submitted sample, or the earliest evidence
+  stage whose top-12 pool contained it (`judge-ui:metadata`, `judge-ui:wikipedia`, ...).
+* **Metrics.** nDCG@k with gain 2^(g−1)−1 (a 3 is worth three times a 2) is the main metric. For P@k,
+  MAP and MRR, grade ≥ 2 counts as relevant. **judged@10** is the share of a run's top 10 that has a
+  grade; unjudged results count as non-relevant, so runs with lower judged@10 are under-estimated.
 
-Rows starting with `#` are disabled: 12 works not in the annotations, kept so they can be switched back on.
+---
 
-## Workflow
+# Part 2: Rebuilding it locally
 
-Every stage follows the same loop: **enrich → search → pool → judge → import → evaluate → export-site**.
-`pool --stage X` includes runs from X and all earlier stages. It keeps existing judgments, so you only
-grade the new (query, work) pairs a stage brings up (`new_in_this_pool=yes`).
+## 2.1 Requirements
 
-### Judging app (easiest way to grade)
+* Python 3.9+ and the packages in `requirements.txt` (`requests`, `pillow`, `pypdfium2`, `pytest`).
+* For the multimodal stage only: [Ollama](https://ollama.com) with the `gemma3` model (free, runs
+  locally; about 3 GB).
+* **I had to use blind vs not blind Ollama for the two models due API key or cost restrictions for other models**
 
 ```bash
-python3 -m pianoir judge-ui      # opens http://127.0.0.1:8765 -- Ctrl+C to stop
+git clone https://github.com/alexstvn/pianoir.git && cd pianoir
+pip3 install -r requirements.txt
 ```
 
-A local web app, separate from the public site because it writes files. Everything saves as you select save. This is primarily to make things easier to preview all at once while making judgements. Also allows us to see how many documents are left to grade.
+## 2.2 Quick check (offline, a few seconds)
 
-* **Relevance**: pick a stage and a query, then grade each pooled work 1–3 next to the query's
-  narrative, the rendered score pages, the IMSLP metadata and the Wikipedia extract. Add a justification
-  and the evidence you used. Keys: `1`–`3` grade, `Enter` save and next, `J`/`K` move, `←`/`→` turn
-  pages. To avoid bias, the list is shuffled and hides which runs found each work by default. The
-  model's descriptions are hidden too, because they are system output. Saves to
-  `data/qrels/qrels.json` and `.trec`, so `import-judgments` isn't needed. Pools are computed live,
-  so run `search` first.
-* **Pages**: click the first and last page of the music for each document (pieces of sets, then
-  whole works); saves `pdf_pages` to `data/seed/works_seed.csv`.
-* **Descriptions**: the pages gemma3 saw (listed per description), next to its title-given and blind descriptions (shown
-  as A/B until you save). Rate each for accuracy, specificity and hallucination, and pick the better
-  one. Saves to `data/judgments/mm_review.json` and `.csv`, and shows running averages.
-* **Rankings**: every run's top 10 for a query side by side, coloured by your grades, with P@10,
-  nDCG@10 and judged@10. Below that, means over all judged queries, overall and by query category.
-  Click any cell to judge that work. These numbers are a live preview; `evaluate` writes the official ones.
-
-The terminal tool (`judge`) and grading the pool CSV in a spreadsheet still work too.
-
-### 1. Metadata
+The repository already contains everything generated, so these work without fetching anything:
 
 ```bash
-python3 -m pianoir gather                 # already done: 100 documents, cached in data/cache/
-python3 -m pianoir stats                  # era balance, missing scores, non-solo flags
+python3 -m pianoir status                          # what data exists, which runs are ready
+python3 -m pianoir search --query "water imagery"  # rank the collection for any query
+python3 -m pianoir evaluate                        # recompute every metric from data/runs + data/qrels
+python3 -m pytest -q tests                         # 10 tests, incl. Python vs JavaScript BM25F
+python3 -m http.server -d docs 8000                # the website at http://localhost:8000
+```
+
+## 2.3 Building from scratch: the steps used
+
+Each evidence stage follows the same loop: **add evidence → search → pool → judge → evaluate**.
+Pooling at a stage takes the top 12 of every run in that stage *and all earlier stages*, keeps existing
+judgments, and leaves only new query–work pairs to grade, so each stage's judging builds on the last.
+
+### Step 0: Define the collection and queries
+
+* `data/seed/works_seed.csv` lists every document with its IMSLP page (see 2.4). Works were chosen to
+  cover every work in the submitted sample and to give each query a mix of likely relevant and
+  non-relevant candidates.
+* `data/queries/queries.json` holds the 10 queries and narratives from the submitted sample (Q01–Q10),
+  plus two objective queries added afterwards (Q11 "Classical-era pieces in a minor key", Q12 "Fast pieces in a
+  major key"). `data/judgments/submitted_annotations.csv` holds the sample's 51 graded annotations
+  (already merged into `qrels`).
+
+### Step 1: Metadata
+
+```bash
+python3 -m pianoir gather                 # fetch IMSLP metadata via its API -> data/corpus/works.jsonl
+python3 -m pianoir stats                  # era balance, chosen scores, non-solo flags
 python3 -m pianoir search --stage metadata
-python3 -m pianoir baseline               # IMSLP's own search, mapped onto the corpus
-python3 -m pianoir pool --stage metadata  # -> data/judgments/pool_metadata.csv (top 10 of each run)
-python3 -m pianoir judge-ui              # grade in the browser (saves to qrels directly)
-#   or: judge / a spreadsheet on the pool CSV, then import-judgments <csv>
+python3 -m pianoir baseline               # IMSLP's own search, mapped onto the collection
+python3 -m pianoir pool --stage metadata
+python3 -m pianoir judge-ui               # grade the pool in the browser (easier to judge quick)
 python3 -m pianoir evaluate
-python3 -m pianoir export-site
 ```
 
-### 2. Wikipedia (external evidence)
+`gather` cleans IMSLP's wikitext (key and movement-list templates), rejects works not for solo piano,
+builds single pieces of sets from their set's page, and picks one score PDF per work (2.4). IMSLP
+responses are cached in `data/cache/` (not committed), so a fresh run makes about one request per
+second.
+
+### Step 2: Wikipedia (external evidence)
 
 ```bash
-export PIANOIR_CONTACT="stevenson.al@northeastern.edu"  # optional: Wikimedia throttles anonymous bots
-python3 -m pianoir wikipedia              # -> data/enrich/wikipedia.jsonl, lists works with no article
+export PIANOIR_CONTACT="user@northeastern.edu"  # optional: Wikimedia throttles anonymous clients
+python3 -m pianoir wikipedia              # -> data/enrich/wikipedia.jsonl
 python3 -m pianoir search --stage wikipedia && python3 -m pianoir pool --stage wikipedia
-# judge the new rows, then import-judgments / evaluate / export-site
+python3 -m pianoir judge-ui               # grade the new pairs, then evaluate
 ```
-Check the `match=search` rows by hand. They come from a heuristic, and the `match` field shows where
-each article came from.
 
-### 3. Multimodal descriptions (internal evidence)
+Few IMSLP pages link to Wikipedia, so most articles are found by search. Matches were reviewed by hand,
+and wrong ones are corrected in `data/seed/wikipedia_overrides.csv`. 88 of the 100 documents have an
+article about the work; all have one about the composer.
+
+### Step 3: Score PDFs and descriptions (internal evidence)
+
+IMSLP PDFs need to be downloaded manually and imported (they're already in `data/pdfs/`):
 
 ```bash
-python3 -m pianoir download-pdfs          # writes data/pdfs/manifest.csv, shows how many are missing
-python3 -m pianoir download-pdfs --open 10   # opens the next 10 IMSLP download pages in your browser
-python3 -m pianoir import-pdfs ~/Downloads   # copies the saved PDFs to data/pdfs/<work_id>.pdf
-python3 -m pianoir thumbs                 # re-render card thumbnails from the PDFs
-brew install ollama && ollama pull gemma3      # free local vision model: no account, no API key
-python3 -m pianoir describe --limit 10          # title + composer given  -> mm_ollama
-python3 -m pianoir describe --blind --limit 10  # pages only              -> mm_ollama_blind
-python3 -m pianoir describe --redo              # describe again after changing pdf_pages or --pages
-python3 -m pianoir compare-descriptions mm_ollama mm_ollama_blind   # side-by-side accuracy rubric sheet
-python3 -m pianoir search --stage multimodal && python3 -m pianoir pool --stage multimodal
+python3 -m pianoir download-pdfs --open 10    # opens the next 10 IMSLP download pages in the browser
+python3 -m pianoir import-pdfs ~/Downloads    # matches saved files to documents -> data/pdfs/<id>.pdf
+python3 -m pianoir thumbs                     # first-page thumbnails for the website
 ```
-IMSLP serves files only to a real browser: a script gets a "JavaScript is required" page instead of
-the PDF. So the PDFs are downloaded in your browser, where you also accept IMSLP's disclaimer. Keep
-IMSLP's filename when saving, and `import-pdfs` matches each file to its work. Files you renamed to
-`<work_id>.pdf` are picked up too. `data/pdfs/manifest.csv` lists every link and filename.
+`download-pdfs` will open up the next 10 PDFs left to download and `import-pdfs` will convert them into saved documents. It's important to cycle between these two commands since this is how `download-pdfs` will determine the next 10 documents to download.
 
-Each description sees `--pages` pages (default 4) spread across the music: the first page of the
-`pdf_pages` range, then evenly spaced pages to its last page (without `pdf_pages`: first music page to
-the end of the PDF). So later movements count too, e.g. the Moonlight Sonata's *Presto agitato*. Each
-record lists the PDF pages it used.
+Then, in judge-ui's **Pages** tab, the first and last page of the music should be set for every document, so covers and prefaces are skipped and single pieces point at their own pages. 
 
-The descriptions run entirely on your machine (about 40 s per document with 4 pages on a 16 GB Mac), so
-nothing in the project needs a paid service. The blind run is the control: when the model is told the
-title, it tends to describe what it *knows* about the piece (e.g. invented tempo markings) rather than
-what is printed. A gap between the two runs measures that. To try another free model, run e.g.
-`describe --model gemma3:12b --name mm_gemma12b`, then add a run for that field in `config.py`.
-(Homebrew Ollama 0.40 cannot load `qwen2.5vl`, which is why gemma3 is the default.)
-`--blind` hides the title and composer from the model, so its description has to come from the notation.
-The printed title on page 1 can still give it away.
+The local vision model describes four pages spread evenly across that range, twice:
 
-### 4. Combined
+```bash
+brew install ollama && ollama pull gemma3
+python3 -m pianoir describe                   # given title + composer  -> data/enrich/mm_ollama.jsonl
+python3 -m pianoir describe --blind           # pages only              -> data/enrich/mm_ollama_blind.jsonl
+python3 -m pianoir search --stage multimodal && python3 -m pianoir pool --stage multimodal
+python3 -m pianoir judge-ui                   # grade new pairs; rate descriptions in the Descriptions tab
+```
 
+Each description is a fixed set of fields (tempo markings and character, meter, texture, harmony and
+key, technical demands, difficulty, mood and imagery, style period, genre, summary) and lists the pages
+it used. The blind run is the control: told the title, the model tends to describe what it already knows about a piece rather than what is printed.
+
+### Step 4: Combined run, evaluation and outputs
+Run this after manually judging everything in `judge-ui`!
 ```bash
 python3 -m pianoir search --stage combined && python3 -m pianoir pool --stage combined
-python3 -m pianoir import-judgments data/judgments/pool_combined.csv && python3 -m pianoir evaluate
-python3 -m pianoir export-site
+python3 -m pianoir evaluate                       # -> data/eval/summary.md and .json
+python3 -m pianoir export-site                    # -> docs/data/ for the website
+python3 section2_report/make_tables.py            # -> the report's LaTeX tables
 ```
 
-## Relevance scale and metrics
+## 2.4 How the collection is defined
 
-Grades 1–3, as in the submitted sample: 3 = very relevant, 2 = somewhat relevant, 1 = not relevant
-(`GRADE_MIN`/`GRADE_MAX` in config). For binary metrics (P@k, AP, RR), grade ≥ 2 counts as relevant
-(`RELEVANT_THRESHOLD`). nDCG uses gain 2^(g−1)−1, so a 3 is worth three times a 2. Because unjudged documents count as
-non-relevant, `evaluate` also reports **judged@10** so stages with incomplete pools can still be compared fairly.
-`data/runs/*.trec` and `data/qrels/qrels.trec` follow the standard TREC formats, so `trec_eval` or
-`ir_measures` work too.
+Each row of `data/seed/works_seed.csv` has a `role`:
 
-## Website (GitHub Pages)
+* `work`: one IMSLP work page = one document (79).
+* `excerpt`: one piece of a set (21). `part_match` picks its line from the set's movement list, and it
+  shares the set's PDF.
+* `parent`: the set itself, fetched for its metadata and PDF but not searched (14).
 
-Push the repo, then go to **Settings → Pages → Deploy from branch → `main` / `docs`**.
-To preview locally:
+`pdf_pages` (e.g. `3-24`, 1-based) marks where the music is in the PDF. Rows starting with `#` are
+disabled: 12 works from an earlier draft of the collection, kept so they can be switched back on (their
+PDFs aren't committed).
+
+**Score selection (one PDF per work).** Only IMSLP's *Sheet Music* files are considered (not
+arrangements). Candidates are ranked by these criteria, each breaking ties left by the one before
+(`pianoir/imslp.py: score_quality, choose_best_score`):
+
+1. **Complete score**, not a selection or single part.
+2. **Printed, not handwritten**: not a manuscript scan, and no mention of manuscript, autograph,
+   facsimile or similar in its description (IMSLP files many facsimiles as normal scans).
+3. **Modern engraving**: newly typeset, or published in 1850 or later (plate numbers are not mistaken
+   for years).
+4. **Most downloads.** IMSLP's star ratings can't be used: they are filled in by JavaScript, so every
+   file reads 0.0/10 outside a browser.
+
+Each pick records why it won (`score.selection` in `works.jsonl`). A pick can be overridden in
+`data/seed/score_overrides.csv`, followed by `python3 -m pianoir gather --refresh`.
+
+## 2.5 The judging app
 
 ```bash
-python3 -m http.server -d docs 8000
+python3 -m pianoir judge-ui      # opens http://127.0.0.1:8765 (Ctrl+C to stop)
 ```
 
-* **Home**: overview of the evidence stages plus a `[ SELECT A SAMPLE QUERY ]` demo that replays the exported runs as cards, with a run switcher.
-* **Explore**: live BM25F in the browser, with field toggles, weights, k1/b, and an era filter.
-* **Reports**: query types, narratives, judged results with justifications, and metrics by run and by category.
-* **Add a score**: search IMSLP from the browser, apply the score-selection rule, and download a JSON record.
-  Save the PDF next to it with the same name, then run `python3 -m pianoir add-record <file>.json`.
+A **local** web app, kept separate from the public website because it writes to the data files:
 
-Re-run `python3 -m pianoir export-site` after any change to the data.
+* **Relevance**: for a chosen stage and query, shows the narrative and each pooled work with its score
+  pages, IMSLP metadata and Wikipedia text. Grade 1–3, write a justification, tick the evidence used,
+  and press Enter to save and move on. To avoid bias, the pool is shuffled, and which runs retrieved
+  each work and the model's descriptions are hidden by default. Saves directly to `data/qrels/`.
+* **Pages**: click the first and last page of the music for each document (writes `pdf_pages`).
+* **Descriptions**: the pages the model saw, beside its title-given and blind descriptions, labeled
+  A/B until rated. Rate each for accuracy, specificity and invented details, and pick the better one.
+* **Rankings**: every run's top 10 for a query side by side, coloured by grade, with live metrics.
 
-## Score-selection rule (one PDF per work)
+## 2.6 Known limitations
 
-Only files in IMSLP's *Sheet Music* section **before** "Arrangements and Transcriptions" are considered,
-which excludes transcriptions. Candidates are ranked by these criteria in order. Each one only breaks
-ties left by the criteria above it (`pianoir/imslp.py: score_quality, choose_best_score`):
-
-1. **Complete score** of the whole work (not "Selections", "Part", "No. 3").
-2. **Printed, not handwritten**: the IMSLP *Image Type* is not "Manuscript Scan", *and* the description,
-   publisher info, misc. notes and file name do not mention manuscript / autograph / holograph /
-   facsimile / copyist / Stichvorlage. IMSLP often files a facsimile as a "Normal Scan", so the keyword
-   check is needed.
-3. **Modern engraving**: typeset (newly engraved), or published in or after `SCORE_MODERN_YEAR` (1850).
-   An unknown year ranks below that, and older prints rank last. Plate numbers are ignored when reading
-   the year. Set `PREFER_MODERN_EDITIONS = False` in `config.py` to skip this step.
-4. **Most downloads**: this is the popularity signal. IMSLP's star ratings are filled in by JavaScript
-   in the browser, so every page the API returns shows 0.0/10 and ratings can't be used.
-
-Each chosen file records why it won in `score.selection` (e.g. `complete, printed, modern print (1892),
-5242 downloads`). `python3 -m pianoir stats` summarises the picks. To override a pick, add a row
-`id,file_index,notes` to `data/seed/score_overrides.csv` (the file index is the `#NNNNN` number on
-IMSLP), then run `python3 -m pianoir gather --refresh`. The next three candidates are stored in
-`alt_scores`. The Add tab on the site uses the same rule.
-
-## Known limitations / barriers
-
-* IMSLP search is literal, so the seed CSV pins exact page titles for works whose lookup failed.
-* Documents are IMSLP work pages, except where the annotations grade one piece of a set (Raindrop
-  Prelude, Winter Wind, Reflets dans l'eau...): those pieces are documents of their own, built from the
-  set's IMSLP page (their own movement line and key) plus the piece's own Wikipedia article where one
-  exists. Two annotated sets also keep a piece as a separate document (Kinderszenen / Träumerei, Chopin
-  Sonata No.2 / Marche funèbre), so those overlap.
-* Pieces of a set share the set's PDF. Until their `pdf_pages` are filled in, the score viewer opens the
-  set and `describe` skips them, because the set's first pages are a different piece.
-* Only a few IMSLP pages link to Wikipedia themselves. The rest rely on the search heuristic and on
-  `wikipedia_overrides.csv` (every annotated document is pinned to the article its quotes come from).
-* "Contemporary" works on IMSLP are mostly early 20th century, because later works are still under copyright.
-* **Lexicon bias:** the glosses in `lexicon.py` were written by hand, and some (e.g. *barcarolle → water*)
-  overlap directly with sample queries, so `bm25_meta_norm` partly measures the lexicon author's
-  knowledge. Report this honestly, or freeze the lexicon before writing the final queries, or ablate the
-  `GENRE` glosses on their own.
+* **Small and single-assessor.** 100 documents and 12 queries, all judged by the author, who also wrote
+  the queries. Results show trends, not statistically significant differences.
+* **Lexicon bias.** The glosses in `pianoir/lexicon.py` were written by hand and some overlap with the
+  queries (e.g. *barcarolle* → water), so part of the normalized-metadata gain reflects the author's
+  knowledge.
+* **Whole works vs. movements.** Most documents are whole works, but relevance often depends on one
+  movement. Two sets also keep a piece as a separate document (*Kinderszenen* / *Träumerei*, Chopin's
+  Sonata No. 2 / *Marche funèbre*), so those overlap.
+* **Copyright limits the period.** "Contemporary" works on IMSLP are mostly early 20th century, because
+  later works are still under copyright.
+* **Score descriptions are not ground truth.** Even blind, the model can read the title printed on
+  page 1, and it sometimes invents markings or cannot read time signatures properly.

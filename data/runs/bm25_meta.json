@@ -1003,6 +1003,836 @@
           }
         }
       }
+    ],
+    "Q11": [
+      {
+        "id": "alkan-op39",
+        "score": 3.3634,
+        "rank": 1,
+        "explain": {
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.568,
+            "fields": {
+              "title": 1.358,
+              "meta_raw": 6.587
+            }
+          },
+          "key": {
+            "idf": 4.21,
+            "contribution": 2.795,
+            "fields": {
+              "title": 1.358,
+              "meta_raw": 1.013
+            }
+          }
+        }
+      },
+      {
+        "id": "mozart-k397",
+        "score": 1.8907,
+        "rank": 2,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.467,
+            "fields": {
+              "meta_raw": 2.209
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.424,
+            "fields": {
+              "meta_raw": 2.209
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-fur-elise",
+        "score": 1.8437,
+        "rank": 3,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.305,
+            "fields": {
+              "meta_raw": 1.634
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.539,
+            "fields": {
+              "title": 2.316,
+              "meta_raw": 3.267
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-op31-2",
+        "score": 1.7565,
+        "rank": 4,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.243,
+            "fields": {
+              "meta_raw": 1.461
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.514,
+            "fields": {
+              "meta_raw": 4.383
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-op2-1",
+        "score": 1.7323,
+        "rank": 5,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.197,
+            "fields": {
+              "meta_raw": 1.347
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.535,
+            "fields": {
+              "meta_raw": 5.387
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-op13",
+        "score": 1.715,
+        "rank": 6,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.208,
+            "fields": {
+              "meta_raw": 1.374
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.507,
+            "fields": {
+              "meta_raw": 4.121
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-op27-2",
+        "score": 1.557,
+        "rank": 7,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.078,
+            "fields": {
+              "meta_raw": 1.091
+            }
+          },
+          "minor": {
+            "idf": 0.654,
+            "contribution": 0.479,
+            "fields": {
+              "meta_raw": 3.274
+            }
+          }
+        }
+      },
+      {
+        "id": "mozart-k331",
+        "score": 1.3051,
+        "rank": 8,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.305,
+            "fields": {
+              "meta_raw": 1.634
+            }
+          }
+        }
+      },
+      {
+        "id": "haydn-hob16-52",
+        "score": 1.2311,
+        "rank": 9,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.231,
+            "fields": {
+              "meta_raw": 1.431
+            }
+          }
+        }
+      },
+      {
+        "id": "mozart-k545",
+        "score": 1.1755,
+        "rank": 10,
+        "explain": {
+          "classical": {
+            "idf": 2.264,
+            "contribution": 1.176,
+            "fields": {
+              "meta_raw": 1.296
+            }
+          }
+        }
+      },
+      {
+        "id": "beethoven-op53",
+        "score": 1.0782,
+        "rank": 11,
+        "explain": null
+      },
+      {
+        "id": "chopin-mazurka-op17-4",
+        "score": 0.5718,
+        "rank": 12,
+        "explain": null
+      },
+      {
+        "id": "chopin-etude-op10-12",
+        "score": 0.5623,
+        "rank": 13,
+        "explain": null
+      },
+      {
+        "id": "chopin-etude-op25-11",
+        "score": 0.5598,
+        "rank": 14,
+        "explain": null
+      },
+      {
+        "id": "chopin-etude-op10-4",
+        "score": 0.556,
+        "rank": 15,
+        "explain": null
+      },
+      {
+        "id": "chopin-prelude-op28-20",
+        "score": 0.5559,
+        "rank": 16,
+        "explain": null
+      },
+      {
+        "id": "chopin-prelude-op28-4",
+        "score": 0.5559,
+        "rank": 17,
+        "explain": null
+      },
+      {
+        "id": "chopin-prelude-op28-16",
+        "score": 0.5472,
+        "rank": 18,
+        "explain": null
+      },
+      {
+        "id": "chopin-nocturne-c-sharp-minor",
+        "score": 0.5441,
+        "rank": 19,
+        "explain": null
+      },
+      {
+        "id": "scarlatti-k141",
+        "score": 0.5437,
+        "rank": 20,
+        "explain": null
+      },
+      {
+        "id": "chopin-sonata-2",
+        "score": 0.541,
+        "rank": 21,
+        "explain": null
+      },
+      {
+        "id": "chopin-waltz-op64-2",
+        "score": 0.5405,
+        "rank": 22,
+        "explain": null
+      },
+      {
+        "id": "scriabin-op8",
+        "score": 0.5296,
+        "rank": 23,
+        "explain": null
+      },
+      {
+        "id": "bach-partita-2",
+        "score": 0.5194,
+        "rank": 24,
+        "explain": null
+      },
+      {
+        "id": "rachmaninoff-op23",
+        "score": 0.507,
+        "rank": 25,
+        "explain": null
+      },
+      {
+        "id": "rachmaninoff-op3",
+        "score": 0.5013,
+        "rank": 26,
+        "explain": null
+      },
+      {
+        "id": "ravel-sonatine",
+        "score": 0.4956,
+        "rank": 27,
+        "explain": null
+      },
+      {
+        "id": "schubert-d780",
+        "score": 0.4935,
+        "rank": 28,
+        "explain": null
+      },
+      {
+        "id": "bartok-for-children",
+        "score": 0.4851,
+        "rank": 29,
+        "explain": null
+      },
+      {
+        "id": "chopin-funeral-march",
+        "score": 0.4725,
+        "rank": 30,
+        "explain": null
+      },
+      {
+        "id": "ravel-tombeau",
+        "score": 0.47,
+        "rank": 31,
+        "explain": null
+      },
+      {
+        "id": "ravel-miroirs",
+        "score": 0.4671,
+        "rank": 32,
+        "explain": null
+      },
+      {
+        "id": "schumann-carnaval",
+        "score": 0.458,
+        "rank": 33,
+        "explain": null
+      },
+      {
+        "id": "brahms-op117",
+        "score": 0.4554,
+        "rank": 34,
+        "explain": null
+      },
+      {
+        "id": "dvorak-humoresques",
+        "score": 0.452,
+        "rank": 35,
+        "explain": null
+      },
+      {
+        "id": "mendelssohn-op19b",
+        "score": 0.452,
+        "rank": 36,
+        "explain": null
+      },
+      {
+        "id": "franck-prelude-choral-fugue",
+        "score": 0.45,
+        "rank": 37,
+        "explain": null
+      },
+      {
+        "id": "smetana-czech-dances",
+        "score": 0.4473,
+        "rank": 38,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op111",
+        "score": 0.4446,
+        "rank": 39,
+        "explain": null
+      },
+      {
+        "id": "faure-barcarolle-1",
+        "score": 0.4192,
+        "rank": 40,
+        "explain": null
+      },
+      {
+        "id": "debussy-suite-bergamasque",
+        "score": 0.4152,
+        "rank": 41,
+        "explain": null
+      },
+      {
+        "id": "grieg-ballade-op24",
+        "score": 0.4146,
+        "rank": 42,
+        "explain": null
+      },
+      {
+        "id": "beethoven-bagatelles-op126",
+        "score": 0.4129,
+        "rank": 43,
+        "explain": null
+      },
+      {
+        "id": "liszt-sonata",
+        "score": 0.4014,
+        "rank": 44,
+        "explain": null
+      },
+      {
+        "id": "clara-schumann-op6",
+        "score": 0.393,
+        "rank": 45,
+        "explain": null
+      },
+      {
+        "id": "balakirev-islamey",
+        "score": 0.3772,
+        "rank": 46,
+        "explain": null
+      },
+      {
+        "id": "liszt-hungarian-rhapsody-2",
+        "score": 0.3627,
+        "rank": 47,
+        "explain": null
+      },
+      {
+        "id": "chopin-ballade-1",
+        "score": 0.3558,
+        "rank": 48,
+        "explain": null
+      },
+      {
+        "id": "grieg-op43",
+        "score": 0.3529,
+        "rank": 49,
+        "explain": null
+      },
+      {
+        "id": "schubert-d899",
+        "score": 0.3525,
+        "rank": 50,
+        "explain": null
+      }
+    ],
+    "Q12": [
+      {
+        "id": "alkan-op39",
+        "score": 2.9836,
+        "rank": 1,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.189,
+            "fields": {
+              "meta_raw": 0.507
+            }
+          },
+          "key": {
+            "idf": 4.21,
+            "contribution": 2.795,
+            "fields": {
+              "title": 1.358,
+              "meta_raw": 1.013
+            }
+          }
+        }
+      },
+      {
+        "id": "schumann-kinderszenen",
+        "score": 1.8517,
+        "rank": 2,
+        "explain": {
+          "fast": {
+            "idf": 4.21,
+            "contribution": 1.852,
+            "fields": {
+              "meta_raw": 0.942
+            }
+          }
+        }
+      },
+      {
+        "id": "czerny-op299",
+        "score": 0.5773,
+        "rank": 3,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.577,
+            "fields": {
+              "meta_raw": 11.911
+            }
+          }
+        }
+      },
+      {
+        "id": "schumann-carnaval",
+        "score": 0.5643,
+        "rank": 4,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.564,
+            "fields": {
+              "meta_raw": 9.522
+            }
+          }
+        }
+      },
+      {
+        "id": "brahms-op118-2",
+        "score": 0.559,
+        "rank": 5,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.559,
+            "fields": {
+              "title": 2.901,
+              "meta_raw": 5.874
+            }
+          }
+        }
+      },
+      {
+        "id": "chopin-etude-op10-1",
+        "score": 0.55,
+        "rank": 6,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.55,
+            "fields": {
+              "title": 2.576,
+              "meta_raw": 5.145
+            }
+          }
+        }
+      },
+      {
+        "id": "chopin-polonaise-op53",
+        "score": 0.5451,
+        "rank": 7,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.545,
+            "fields": {
+              "title": 3.321,
+              "meta_raw": 3.916
+            }
+          }
+        }
+      },
+      {
+        "id": "chopin-nocturne-op9-2",
+        "score": 0.5389,
+        "rank": 8,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.539,
+            "fields": {
+              "title": 2.316,
+              "meta_raw": 4.383
+            }
+          }
+        }
+      },
+      {
+        "id": "bach-wtc1-prelude-c",
+        "score": 0.5314,
+        "rank": 9,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.531,
+            "fields": {
+              "title": 1.927,
+              "meta_raw": 4.205
+            }
+          }
+        }
+      },
+      {
+        "id": "chopin-prelude-op28-15",
+        "score": 0.5284,
+        "rank": 10,
+        "explain": {
+          "major": {
+            "idf": 0.635,
+            "contribution": 0.528,
+            "fields": {
+              "title": 2.104,
+              "meta_raw": 3.817
+            }
+          }
+        }
+      },
+      {
+        "id": "haydn-hob16-52",
+        "score": 0.5253,
+        "rank": 11,
+        "explain": null
+      },
+      {
+        "id": "scriabin-op8",
+        "score": 0.5144,
+        "rank": 12,
+        "explain": null
+      },
+      {
+        "id": "dvorak-humoresques",
+        "score": 0.5009,
+        "rank": 13,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op53",
+        "score": 0.4984,
+        "rank": 14,
+        "explain": null
+      },
+      {
+        "id": "chaminade-op35",
+        "score": 0.4982,
+        "rank": 15,
+        "explain": null
+      },
+      {
+        "id": "grieg-slatter-op72",
+        "score": 0.4947,
+        "rank": 16,
+        "explain": null
+      },
+      {
+        "id": "schubert-d899",
+        "score": 0.4944,
+        "rank": 17,
+        "explain": null
+      },
+      {
+        "id": "bach-french-suite-5",
+        "score": 0.4923,
+        "rank": 18,
+        "explain": null
+      },
+      {
+        "id": "beethoven-bagatelles-op126",
+        "score": 0.4917,
+        "rank": 19,
+        "explain": null
+      },
+      {
+        "id": "schubert-d780",
+        "score": 0.4792,
+        "rank": 20,
+        "explain": null
+      },
+      {
+        "id": "albeniz-suite-espanola",
+        "score": 0.4733,
+        "rank": 21,
+        "explain": null
+      },
+      {
+        "id": "rachmaninoff-op23",
+        "score": 0.4712,
+        "rank": 22,
+        "explain": null
+      },
+      {
+        "id": "debussy-childrens-corner",
+        "score": 0.4664,
+        "rank": 23,
+        "explain": null
+      },
+      {
+        "id": "liszt-feux-follets",
+        "score": 0.4618,
+        "rank": 24,
+        "explain": null
+      },
+      {
+        "id": "bartok-for-children",
+        "score": 0.4608,
+        "rank": 25,
+        "explain": null
+      },
+      {
+        "id": "grieg-op43",
+        "score": 0.4453,
+        "rank": 26,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op2-1",
+        "score": 0.4396,
+        "rank": 27,
+        "explain": null
+      },
+      {
+        "id": "mendelssohn-op19b",
+        "score": 0.439,
+        "rank": 28,
+        "explain": null
+      },
+      {
+        "id": "boulanger-trois-morceaux",
+        "score": 0.4344,
+        "rank": 29,
+        "explain": null
+      },
+      {
+        "id": "mozart-k545",
+        "score": 0.4344,
+        "rank": 30,
+        "explain": null
+      },
+      {
+        "id": "smetana-czech-dances",
+        "score": 0.4344,
+        "rank": 31,
+        "explain": null
+      },
+      {
+        "id": "ravel-gaspard",
+        "score": 0.4147,
+        "rank": 32,
+        "explain": null
+      },
+      {
+        "id": "schumann-traumerei",
+        "score": 0.4071,
+        "rank": 33,
+        "explain": null
+      },
+      {
+        "id": "debussy-suite-bergamasque",
+        "score": 0.4032,
+        "rank": 34,
+        "explain": null
+      },
+      {
+        "id": "chopin-barcarolle",
+        "score": 0.3983,
+        "rank": 35,
+        "explain": null
+      },
+      {
+        "id": "chopin-berceuse",
+        "score": 0.3983,
+        "rank": 36,
+        "explain": null
+      },
+      {
+        "id": "clara-schumann-op6",
+        "score": 0.3816,
+        "rank": 37,
+        "explain": null
+      },
+      {
+        "id": "joplin-maple-leaf",
+        "score": 0.3701,
+        "rank": 38,
+        "explain": null
+      },
+      {
+        "id": "balakirev-islamey",
+        "score": 0.3663,
+        "rank": 39,
+        "explain": null
+      },
+      {
+        "id": "mozart-k331",
+        "score": 0.3663,
+        "rank": 40,
+        "explain": null
+      },
+      {
+        "id": "ravel-tombeau",
+        "score": 0.3561,
+        "rank": 41,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op31-2",
+        "score": 0.3489,
+        "rank": 42,
+        "explain": null
+      },
+      {
+        "id": "ravel-pavane",
+        "score": 0.3489,
+        "rank": 43,
+        "explain": null
+      },
+      {
+        "id": "satie-gymnopedie-1",
+        "score": 0.3456,
+        "rank": 44,
+        "explain": null
+      },
+      {
+        "id": "gottschalk-banjo",
+        "score": 0.3423,
+        "rank": 45,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op13",
+        "score": 0.3392,
+        "rank": 46,
+        "explain": null
+      },
+      {
+        "id": "brahms-op117",
+        "score": 0.3392,
+        "rank": 47,
+        "explain": null
+      },
+      {
+        "id": "franck-prelude-choral-fugue",
+        "score": 0.333,
+        "rank": 48,
+        "explain": null
+      },
+      {
+        "id": "beethoven-op111",
+        "score": 0.327,
+        "rank": 49,
+        "explain": null
+      },
+      {
+        "id": "ravel-sonatine",
+        "score": 0.3241,
+        "rank": 50,
+        "explain": null
+      }
     ]
   }
 }

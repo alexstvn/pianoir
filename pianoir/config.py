@@ -52,7 +52,7 @@ SCORE_OVERRIDES_CSV = DATA / "seed" / "score_overrides.csv"
 # Graded scale from the proposal: 1 (not relevant) .. 5 (perfect match).
 GRADE_MIN, GRADE_MAX = 1, 3   # 3 = very relevant, 2 = somewhat relevant, 1 = not relevant
 RELEVANT_THRESHOLD = 2  # grade >= 2 ("somewhat relevant") counts as relevant for P@k, AP, RR
-POOL_DEPTH = 10         # top-k from each run goes into the judging pool
+POOL_DEPTH = 12         # top-k from each run goes into the judging pool (was 10 before Q11-Q12 were added)
 EVAL_CUTOFFS = (5, 10)
 
 # ---------------------------------------------------------------- BM25F
