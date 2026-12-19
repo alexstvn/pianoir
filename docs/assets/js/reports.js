@@ -60,7 +60,7 @@
     }).join("");
     return `<details class="query"><summary><span class="qid">${esc(q.id)}</span><span class="qt">${esc(q.query)}</span>
         <span class="chip">${esc(q.category)}</span>${q.status === "draft" ? `<span class="chip pending">draft narrative</span>` : ""}
-        <span class="small muted">${Object.keys(judged).length} judged · ${nRel} relevant · expected ${esc(q.expected_relevant || "?")}</span></summary>
+        <span class="small muted">${Object.keys(judged).length} judged · ${nRel} relevant · expected ${esc(q.expected_relevant || "5-10")}</span></summary>
       <div class="inner">
         <p class="narrative"><b>Narrative.</b> ${esc(q.narrative)}</p>
         ${perRun ? `<p class="small">nDCG@10 by run: ${perRun}</p>` : ""}
