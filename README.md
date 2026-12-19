@@ -1,6 +1,4 @@
-# PianoIR: finding solo piano works by musical style
-
-CS 6200 (Information Retrieval) final project.
+# PianoIR: Semantic Search on Piano Music
 
 Pianists often look for *a kind* of piece ("something stormy", "a slow piece in a minor key", "waltzes")
 rather than a specific title, but IMSLP, the largest free score library, can only be searched by title,
@@ -16,12 +14,6 @@ short natural-language style queries, and measures how much each layer of **docu
 
 Every run uses **BM25F, written from scratch** (`pianoir/bm25.py`). The website runs the same algorithm in
 JavaScript, and a test checks that both give identical rankings.
-
-**Headline results** (Q01–Q10, 209 graded judgments, nDCG@10): raw metadata 0.418 → normalized
-metadata 0.655 → + Wikipedia 0.698 → all evidence **0.726**. IMSLP's own search finds none of the
-collection's works for any query. Full tables: [`data/eval/summary.md`](data/eval/summary.md).
-
-This README has two parts:
 
 1. **[Viewing the project](#part-1-viewing-the-project-no-installation)**: the website, where every
    deliverable is, and what each file and folder contains. Nothing to install.
@@ -41,7 +33,6 @@ This README has two parts:
 | **Home** | The evidence stages, and a sample-query demo: pick one of the 12 queries and a run to see its ranked result cards, with grades. |
 | **Explore** | A live search box running BM25F in the browser over the collection. Fields (metadata, Wikipedia, score descriptions) can be switched on and off and reweighted; each card has a "why this rank?" breakdown by term and field. |
 | **Reports** | The queries and their narratives, every judged result with its grade and justification, and the metrics by run and by query type. |
-| **Add a score** | A demo of the score-selection rule: searches IMSLP from the browser and picks the best PDF for a work. It doesn't change the collection. |
 
 Each result card links to the work's IMSLP page, the chosen score PDF and its Wikipedia article.
 
@@ -275,7 +266,7 @@ Each pick records why it won (`score.selection` in `works.jsonl`). A pick can be
 python3 -m pianoir judge-ui      # opens http://127.0.0.1:8765 (Ctrl+C to stop)
 ```
 
-A **local** web app, kept separate from the public website because it writes to the data files:
+A **local** web app, kept separate from the public website because it writes to the data files (helps to judge everything without using terminal / editing csvs):
 
 * **Relevance**: for a chosen stage and query, shows the narrative and each pooled work with its score
   pages, IMSLP metadata and Wikipedia text. Grade 1–3, write a justification, tick the evidence used,
@@ -285,18 +276,3 @@ A **local** web app, kept separate from the public website because it writes to 
 * **Descriptions**: the pages the model saw, beside its title-given and blind descriptions, labeled
   A/B until rated. Rate each for accuracy, specificity and invented details, and pick the better one.
 * **Rankings**: every run's top 10 for a query side by side, coloured by grade, with live metrics.
-
-## 2.6 Known limitations
-
-* **Small and single-assessor.** 100 documents and 12 queries, all judged by the author, who also wrote
-  the queries. Results show trends, not statistically significant differences.
-* **Lexicon bias.** The glosses in `pianoir/lexicon.py` were written by hand and some overlap with the
-  queries (e.g. *barcarolle* → water), so part of the normalized-metadata gain reflects the author's
-  knowledge.
-* **Whole works vs. movements.** Most documents are whole works, but relevance often depends on one
-  movement. Two sets also keep a piece as a separate document (*Kinderszenen* / *Träumerei*, Chopin's
-  Sonata No. 2 / *Marche funèbre*), so those overlap.
-* **Copyright limits the period.** "Contemporary" works on IMSLP are mostly early 20th century, because
-  later works are still under copyright.
-* **Score descriptions are not ground truth.** Even blind, the model can read the title printed on
-  page 1, and it sometimes invents markings or cannot read time signatures properly.

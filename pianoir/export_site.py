@@ -5,15 +5,12 @@ The site (GitHub Pages, folder /docs) never calls Python. This is just to make t
 from __future__ import annotations
 
 import datetime as dt
-import json
 from pathlib import Path
-from typing import List
 
 from . import config
 from .fields import available_fields, build_docs
-from .gather import read_seed, write_seed
 from .search import load_queries, runnable
-from .util import log, read_json, read_jsonl, write_json, write_jsonl
+from .util import log, read_json, read_jsonl, write_json
 
 SITE_TOP_K = 15
 MAX_FIELD_CHARS = 20000
@@ -72,28 +69,3 @@ def export_site() -> None:
     size = sum(f.stat().st_size for f in out.glob("*.json")) / 1e6
     log("Site data: %d works, %d runs, %.1f MB -> %s" % (len(cards), len(runs), size, out))
 
-
-def add_records(paths: List[str]) -> None:
-    """Merge JSON exported from the site's 'Add a score' tab into seed + corpus."""
-    seed = read_seed()
-    seed_ids = {r["id"] for r in seed}
-    corpus = {w["id"]: w for w in read_jsonl(config.CORPUS_JSONL)}
-    for p in paths:
-        obj = json.loads(Path(p).read_text(encoding="utf-8"))
-        rec = obj["record"]
-        wid = rec["id"]
-        if wid not in seed_ids:
-            seed.append(obj.get("seed") or {"id": wid, "composer": rec["composer"], "query": rec["title"],
-                                            "imslp_page": rec["imslp_page"], "era_bucket": rec.get("era_bucket", "")})
-            seed_ids.add(wid)
-        corpus[wid] = rec
-        log("  added %s (%s)" % (wid, rec["imslp_page"]))
-        pdf = Path(p).with_suffix(".pdf")
-        if pdf.exists():
-            target = config.PDF_DIR / (wid + ".pdf")
-            target.write_bytes(pdf.read_bytes())
-            log("    paired PDF -> %s" % target)
-    write_seed(seed)
-    order = [r["id"] for r in seed]
-    write_jsonl(config.CORPUS_JSONL, [corpus[i] for i in order if i in corpus])
-    log("Re-run `python -m pianoir gather --only <id>` to refresh from IMSLP if needed.")

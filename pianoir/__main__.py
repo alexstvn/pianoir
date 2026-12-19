@@ -3,7 +3,7 @@
 metadata    gather | stats | search | baseline | pool | judge-ui | judge | import-judgments | evaluate
 wikipedia   wikipedia  (then search/pool/evaluate again)
 multimodal  download-pdfs --open N | import-pdfs | thumbs | describe [--blind] | compare-descriptions
-any time    export-site | add-record | status
+any time    export-site | status
 """
 from __future__ import annotations
 
@@ -85,9 +85,6 @@ def main(argv=None) -> None:
 
     s = sub.add_parser("export-site", help="write docs/data/*.json for GitHub Pages")
 
-    s = sub.add_parser("add-record", help="merge a JSON record exported from the site's Add tab")
-    s.add_argument("json_files", nargs="+")
-
     a = p.parse_args(argv)
 
     if a.cmd == "gather":
@@ -145,9 +142,6 @@ def main(argv=None) -> None:
     elif a.cmd == "export-site":
         from .export_site import export_site
         export_site()
-    elif a.cmd == "add-record":
-        from .export_site import add_records
-        add_records(a.json_files)
 
 
 if __name__ == "__main__":

@@ -6,7 +6,6 @@ const PIR = (() => {
     ["index.html", "Home"],
     ["explore.html", "Explore"],
     ["reports.html", "Reports"],
-    ["add.html", "Add a score"],
   ];
 
   function chrome() {
